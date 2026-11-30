@@ -31,10 +31,11 @@ h2{font:800 26px/1.1 var(--display);text-transform:uppercase;margin:32px 0 12px}
 .grilla li{background:var(--surface);border-radius:4px;overflow:hidden}.grilla a{text-decoration:none;display:block}
 .grilla img,.foto img{width:100%;aspect-ratio:1;object-fit:contain;background:var(--photo);display:block}
 .grilla .t{padding:10px 12px 2px;font-weight:600}.grilla .p{padding:0 12px 12px;color:var(--accent);font-weight:700}.grilla .p small{color:var(--muted);font-weight:400}
-.ficha{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:24px;margin-top:12px}@media(max-width:700px){.ficha{grid-template-columns:1fr}}
+.ficha{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:24px;margin-top:12px}.ficha>*{min-width:0}@media(max-width:700px){.ficha{grid-template-columns:minmax(0,1fr)}}
 table{width:100%;border-collapse:collapse}td,th{padding:10px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 td.pr{font-weight:700;white-space:nowrap}td.pr s{color:var(--muted);font-weight:400;margin-right:6px}td small{color:var(--muted)}
 .of{font-style:normal;font-size:11px;border:1px solid var(--line);border-radius:3px;padding:0 4px;margin-left:6px;color:var(--muted)}
+tr.fila{cursor:pointer}tr.fila:hover td{background:var(--surface)}a.ir{display:inline-block;white-space:nowrap;border:1px solid var(--line);border-radius:4px;padding:6px 12px;text-decoration:none;font-weight:700}.mejor a.ir{background:var(--accent);border-color:var(--accent);color:#0B0E12}@media(max-width:700px){td,th{padding:10px 4px}td.pr s{display:block;margin:0}}
 .mejor td{color:var(--accent)}.links{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}.links a{display:block;border:1px solid var(--line);border-radius:999px;padding:6px 12px;text-decoration:none}
 footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0;color:var(--muted);font-size:14px}
 footer .tienda{color:var(--ink);font-size:15px;margin:0 0 14px}
@@ -85,6 +86,9 @@ if (/github\.io$|elvestuario/.test(location.hostname) && !ES_BOT) {
       var ses = { origen_fuente: o.source, origen_medio: o.medium || "", origen_campana: o.campaign || "",
                   origen_anuncio: o.content || "", origen_termino: o.term || "", origen_pago: pago };
       posthog.register_for_session(ses);
+      // El último origen queda guardado en el navegador: así no se pierde al abrir otra pestaña o volver otro día.
+      posthog.register({ origen_ultimo_fuente: o.source, origen_ultimo_campana: o.campaign || "", origen_ultimo_pago: pago,
+        origen_ultimo_fecha: new Date().toISOString().slice(0, 10) });
       posthog.register_once({ origen_primero_fuente: o.source, origen_primero_medio: o.medium || "",
         origen_primero_campana: o.campaign || "", origen_primero_anuncio: o.content || "", origen_primero_pago: pago,
         origen_primero_fecha: new Date().toISOString().slice(0, 10) });
@@ -112,11 +116,12 @@ if (/github\.io$|elvestuario/.test(location.hostname) && !ES_BOT) {
     <h1>Camiseta Entrenamiento 23/24 de Boca</h1>
     <p class="bajada">Por ahora solo la encontramos en BocaShop, a $65.999.</p>
     <p class="bajada">adidas · Entrenamiento · Temporada 23/24 · Versión hincha</p>
-    <table><thead><tr><th>Tienda</th><th>Precio</th><th></th></tr></thead><tbody><tr><td>BocaShop<i class="of">oficial</i><br><small>Talles: XS</small></td><td class="pr">$65.999</td><td><a href="https://www.bocashop.com.ar/camiseta-entrenamiento-amarilla-boca-jrs-23-24/p" rel="noopener nofollow" target="_blank">Ver en la tienda</a></td></tr></tbody></table>
+    <table><thead><tr><th>Tienda</th><th>Precio</th><th></th></tr></thead><tbody><tr class="fila"><td>BocaShop<i class="of">oficial</i><br><small>Talles: XS</small></td><td class="pr">$65.999</td><td><a class="ir" href="https://www.bocashop.com.ar/camiseta-entrenamiento-amarilla-boca-jrs-23-24/p" rel="noopener nofollow" target="_blank" data-tienda="bocashop" data-nombre-tienda="BocaShop" data-precio="65999" data-mejor="1">Ver</a></td></tr></tbody></table>
     <a class="cta" href="/#boca-hombre">Filtrar por tu talle</a>
   </div>
 </div>
 <h2>Más camisetas de Boca</h2><ul class="links"><li><a href="/boca/retro-1997/">Retro 1997 · desde $120.000</a></li><li><a href="/boca/retro-1995/">Retro 1995 · desde $106.990</a></li><li><a href="/boca/retro-1995-manga-larga/">Retro 1995 · manga larga · desde $111.990</a></li><li><a href="/boca/retro-1993/">Retro 1993 · desde $106.990</a></li><li><a href="/boca/retro-1969/">Retro 1969 · desde $39.990</a></li><li><a href="/boca/titular-26-27-crop-mujer/">Titular 26/27 · Crop · desde $139.999</a></li><li><a href="/boca/titular-26-27/">Titular 26/27 · Azul · desde $159.999</a></li><li><a href="/boca/titular-26-27-manga-larga/">Titular 26/27 · manga larga · desde $189.999</a></li><li><a href="/boca/titular-26-27-version-jugador/">Titular 26/27 · jugador · desde $239.999</a></li><li><a href="/boca/titular-26-27-version-jugador-manga-larga/">Titular 26/27 · jugador · manga larga · desde $269.999</a></li><li><a href="/boca/alternativa-originals-26-27/">Alternativa 26/27 · desde $139.999</a></li><li><a href="/boca/alternativa-stadium-26-27/">Alternativa Stadium 26/27 · desde $159.999</a></li></ul>
+<script>(function(){var I={"club": "boca", "camiseta": "Entrenamiento 23/24", "tipo": "entrenamiento", "camiseta_id": "HY0383", "cantidad_tiendas": 1, "precio_min": 65999, "precio_max": 65999};document.addEventListener('click',function(e){var a=e.target.closest('a.ir');if(!a){var tr=e.target.closest('tr.fila');if(tr&&!e.target.closest('a')){var x=tr.querySelector('a.ir');if(x)x.click();}return;}var d=a.dataset,p=Number(d.precio);var u='';try{var h=new URL(a.href);u=h.hostname.replace(/^www\./,'')+h.pathname;}catch(err){}var props=Object.assign({},I,{origen:'pagina',tienda:d.nombreTienda,tienda_id:d.tienda,precio:p,es_la_mas_barata:d.mejor==='1',tiene_el_talle:true,destino:u,url_destino:a.href.slice(0,300),ahorro_vs_mas_cara:I.precio_max-p,seccion:'pagina_camiseta'});try{if(window.posthog&&posthog.capture)posthog.capture('clic_tienda',props);}catch(err){}try{if(typeof window.fbq==='function')fbq('trackCustom','ClicTienda',{value:p,currency:'ARS',content_name:I.camiseta,content_category:I.club,tienda:d.nombreTienda});}catch(err){}});})();</script>
 
 </main>
 <footer><div class="wrap"><p class="tienda"><b>¿Tenés una tienda de camisetas?</b> Sumala a El Vestuario: <a href="mailto:hola@elvestuario.app?subject=Quiero%20sumar%20mi%20tienda">hola@elvestuario.app</a></p>El Vestuario compara precios de camisetas oficiales en tiendas de Argentina. Los precios son de lista de cada tienda; confirmá precio y talle antes de comprar.<br><a href="https://www.instagram.com/elvestuario.app/">Instagram</a> · <a href="/privacidad/">Privacidad</a></div></footer>
