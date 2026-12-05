@@ -125,14 +125,14 @@ if (/github\.io$|elvestuario/.test(location.hostname) && !ES_BOT) {
   <div>
     <h1>Camiseta Tercera de Argentinos para niños</h1>
     <p class="bajada">Por ahora solo la encontramos en Solo Deportes, a $88.900.</p>
-    <table><thead><tr><th>Tienda</th><th>Precio</th><th></th></tr></thead><tbody><tr class="fila"><td>Solo Deportes<br><small>Talles: 8 · 10 · 12 · 14</small></td><td class="pr">$88.900</td><td><a class="ir" href="https://www.solodeportes.com.ar/camiseta-de-argentinos-juniors-umbro-tercer-recambio-ni-o-gris.html" rel="noopener nofollow" target="_blank" data-tienda="solodeportes" data-nombre-tienda="Solo Deportes" data-precio="88900" data-mejor="1">Ver</a></td></tr></tbody></table>
+    <table><thead><tr><th>Tienda</th><th>Precio</th><th></th></tr></thead><tbody><tr class="fila"><td>Solo Deportes<br><small>Talles: consultar en la tienda</small></td><td class="pr">$88.900</td><td><a class="ir" href="https://www.solodeportes.com.ar/camiseta-de-argentinos-juniors-umbro-tercer-recambio-ni-o-gris.html" rel="noopener nofollow" target="_blank" data-tienda="solodeportes" data-nombre-tienda="Solo Deportes" data-precio="88900" data-mejor="1">Ver</a></td></tr></tbody></table>
     <div class="acciones"><a class="cta" href="/#argentinos-nino">Filtrar por tu talle</a><button type="button" class="compartir" id="compartir"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Compartir</span></button></div>
     <form class="aviso" id="aviso" novalidate>
 <p><b>Seguir esta camiseta.</b> Te avisamos por mail si baja de $88.900 o si vuelve tu talle.</p>
-<div class="fila"><select name="talle" aria-label="Talle"><option value="">Cualquier talle</option><option value="8">Talle 8</option><option value="10">Talle 10</option><option value="12">Talle 12</option><option value="14">Talle 14</option></select><input type="email" name="mail" autocomplete="email" inputmode="email" placeholder="tu mail" aria-label="Tu mail"><input type="text" name="web" tabindex="-1" autocomplete="off" class="trampa" aria-hidden="true"><button type="submit">Avisame</button></div>
+<div class="fila"><input type="email" name="mail" autocomplete="email" inputmode="email" placeholder="tu mail" aria-label="Tu mail"><input type="text" name="web" tabindex="-1" autocomplete="off" class="trampa" aria-hidden="true"><button type="submit">Avisame</button></div>
 <small class="nota">Solo te escribimos si baja o vuelve tu talle. No compartimos tu mail y te das de baja con un clic.</small>
 </form>
-<script>(function(){var I={"id": "75502J160046181", "nombre": "Argentinos · Tercera", "camiseta": "Tercera", "club": "argentinos", "publico": "niño", "min": 88900, "talles": {"solodeportes|8": 88900, "solodeportes|10": 88900, "solodeportes|12": 88900, "solodeportes|14": 88900}},API="https://vestuario-alertas.enriquefox11.workers.dev",f=document.getElementById("aviso");if(!f)return;
+<script>(function(){var I={"id": "75502J160046181", "nombre": "Argentinos · Tercera", "camiseta": "Tercera", "club": "argentinos", "publico": "niño", "min": 88900, "talles": {}},API="https://vestuario-alertas.enriquefox11.workers.dev",f=document.getElementById("aviso");if(!f)return;
 var L=function(k,d){try{var v=JSON.parse(localStorage.getItem(k));return v==null?d:v;}catch(e){return d;}},G=function(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}};
 var ph=function(ev,p){try{if(window.posthog&&posthog.capture)posthog.capture(ev,Object.assign({origen:"pagina",camiseta:I.camiseta,club:I.club},p||{}));}catch(e){}};
 var ya=function(t){f.className="aviso ya";f.innerHTML="<p>"+t+"</p>";};
@@ -154,7 +154,7 @@ ph("crear_alerta",{tipo:"camiseta",talle_alerta:talle||"cualquiera",precio:preci
 try{if(typeof window.fbq==="function")fbq("track","Lead",{content_name:I.camiseta});}catch(e){}})
 .catch(function(err){nota.textContent=ERR[err.message]||"No pudimos activar el aviso. Probá de nuevo en un rato.";nota.className="nota err";btn.disabled=false;btn.textContent="Avisame";ph("error_alerta",{tipo:"camiseta",error:err.message});});});
 })();</script>
-    <p class="bajada">Talles con stock hoy en alguna tienda: 8, 10, 12, 14.</p>
+    
     <p class="bajada">Umbro · Tercera · Versión hincha</p>
   </div>
 </div>
