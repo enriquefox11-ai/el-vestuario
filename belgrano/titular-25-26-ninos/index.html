@@ -125,14 +125,14 @@ if (/github\.io$|elvestuario/.test(location.hostname) && !ES_BOT) {
   <div>
     <h1>Camiseta Titular 25/26 de Belgrano para niños</h1>
     <p class="bajada">Está en 2 tiendas al mismo precio: $59.999.</p>
-    <table><thead><tr><th>Tienda</th><th>Precio</th><th></th></tr></thead><tbody><tr class="fila mejor"><td>Dexter<br><small>Talles: 8</small></td><td class="pr"><s>$88.999</s>$59.999</td><td><a class="ir" href="https://www.dexter.com.ar/camiseta-club-atletico-belgrano-umbro-titular-25-26-infantil/UB3CB160035-434.html" rel="noopener nofollow" target="_blank" data-tienda="dexter" data-nombre-tienda="Dexter" data-precio="59999" data-mejor="1">Ver</a></td></tr><tr class="fila"><td>Stock Center<br><small>Talles: 8</small></td><td class="pr"><s>$88.999</s>$59.999</td><td><a class="ir" href="https://www.stockcenter.com.ar/camiseta-club-atletico-belgrano-umbro-titular-25-26-infantil/UB3CB160035-434.html" rel="noopener nofollow" target="_blank" data-tienda="stockcenter" data-nombre-tienda="Stock Center" data-precio="59999" data-mejor="0">Ver</a></td></tr></tbody></table>
+    <table><thead><tr><th>Tienda</th><th>Precio</th><th></th></tr></thead><tbody><tr class="fila mejor"><td>Dexter<br><small>Talles: 8 · 14</small></td><td class="pr"><s>$88.999</s>$59.999</td><td><a class="ir" href="https://www.dexter.com.ar/camiseta-club-atletico-belgrano-umbro-titular-25-26-infantil/UB3CB160035-434.html" rel="noopener nofollow" target="_blank" data-tienda="dexter" data-nombre-tienda="Dexter" data-precio="59999" data-mejor="1">Ver</a></td></tr><tr class="fila"><td>Stock Center<br><small>Talles: 8 · 14</small></td><td class="pr"><s>$88.999</s>$59.999</td><td><a class="ir" href="https://www.stockcenter.com.ar/camiseta-club-atletico-belgrano-umbro-titular-25-26-infantil/UB3CB160035-434.html" rel="noopener nofollow" target="_blank" data-tienda="stockcenter" data-nombre-tienda="Stock Center" data-precio="59999" data-mejor="0">Ver</a></td></tr></tbody></table>
     <div class="acciones"><a class="cta" href="/#belgrano-nino">Filtrar por tu talle</a><button type="button" class="compartir" id="compartir"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Compartir</span></button></div>
     <form class="aviso" id="aviso" novalidate>
 <p><b>Seguir esta camiseta.</b> Te avisamos por mail si baja de $59.999 o si vuelve tu talle.</p>
-<div class="fila"><select name="talle" aria-label="Talle"><option value="">Cualquier talle</option><option value="8">Talle 8</option></select><input type="email" name="mail" autocomplete="email" inputmode="email" placeholder="tu mail" aria-label="Tu mail"><input type="text" name="web" tabindex="-1" autocomplete="off" class="trampa" aria-hidden="true"><button type="submit">Avisame</button></div>
+<div class="fila"><select name="talle" aria-label="Talle"><option value="">Cualquier talle</option><option value="8">Talle 8</option><option value="14">Talle 14</option></select><input type="email" name="mail" autocomplete="email" inputmode="email" placeholder="tu mail" aria-label="Tu mail"><input type="text" name="web" tabindex="-1" autocomplete="off" class="trampa" aria-hidden="true"><button type="submit">Avisame</button></div>
 <small class="nota">Solo te escribimos si baja o vuelve tu talle. No compartimos tu mail y te das de baja con un clic.</small>
 </form>
-<script>(function(){var I={"id": "UB3CB160035-434", "nombre": "Belgrano · Titular 25/26", "camiseta": "Titular 25/26", "club": "belgrano", "publico": "niño", "min": 59999, "talles": {"dexter|8": 59999, "stockcenter|8": 59999}},API="https://vestuario-alertas.enriquefox11.workers.dev",f=document.getElementById("aviso");if(!f)return;
+<script>(function(){var I={"id": "UB3CB160035-434", "nombre": "Belgrano · Titular 25/26", "camiseta": "Titular 25/26", "club": "belgrano", "publico": "niño", "min": 59999, "talles": {"dexter|8": 59999, "dexter|14": 59999, "stockcenter|8": 59999, "stockcenter|14": 59999}},API="https://vestuario-alertas.enriquefox11.workers.dev",f=document.getElementById("aviso");if(!f)return;
 var L=function(k,d){try{var v=JSON.parse(localStorage.getItem(k));return v==null?d:v;}catch(e){return d;}},G=function(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}};
 var ph=function(ev,p){try{if(window.posthog&&posthog.capture)posthog.capture(ev,Object.assign({origen:"pagina",camiseta:I.camiseta,club:I.club},p||{}));}catch(e){}};
 var ya=function(t){f.className="aviso ya";f.innerHTML="<p>"+t+"</p>";};
@@ -154,7 +154,7 @@ ph("crear_alerta",{tipo:"camiseta",talle_alerta:talle||"cualquiera",precio:preci
 try{if(typeof window.fbq==="function")fbq("track","Lead",{content_name:I.camiseta});}catch(e){}})
 .catch(function(err){nota.textContent=ERR[err.message]||"No pudimos activar el aviso. Probá de nuevo en un rato.";nota.className="nota err";btn.disabled=false;btn.textContent="Avisame";ph("error_alerta",{tipo:"camiseta",error:err.message});});});
 })();</script>
-    <p class="bajada">Talles con stock hoy en alguna tienda: 8.</p>
+    <p class="bajada">Talles con stock hoy en alguna tienda: 8, 14.</p>
     <p class="bajada">Umbro · Titular · Temporada 25/26 · Versión hincha</p>
   </div>
 </div>
