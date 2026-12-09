@@ -357,9 +357,30 @@ details.tiendas[open] summary::after { transform: rotate(-90deg); }
   font-size: clamp(38px, 6vw, 68px); line-height: .95; margin: 0 0 10px; max-width: 18ch;
 }
 .hero p { margin: 0; color: var(--muted); font-size: 18px; }
-.hero a.al-juego { display: inline-block; white-space: nowrap; margin-top: 12px; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 600; }
-.hero a.al-juego:hover { border-color: var(--accent); }
-.hero a.al-juego b { color: var(--accent); }
+/* Tarjeta de Footy (el juego diario): a la derecha en compu, debajo de los talles en celular */
+.hero .wrap.con-juego { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 16px 40px; align-items: center; }
+.hero .wrap.con-juego > .hero-txt { min-width: 0; }
+a.footy { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; align-items: center; padding: 18px 20px; border-radius: 14px; text-decoration: none; color: var(--ink);
+  background: linear-gradient(135deg, rgba(198,242,78,.10), rgba(198,242,78,0) 60%), var(--surface); border: 1px solid rgba(198,242,78,.45); }
+a.footy:hover { border-color: var(--accent); }
+a.footy .f-kick { grid-column: 1 / -1; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+a.footy .f-tit { grid-column: 1 / -1; font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: 44px; line-height: .95; }
+a.footy .f-tit small { font-family: var(--body); font-weight: 600; font-size: 14px; letter-spacing: 0; text-transform: none; color: var(--muted); margin-left: 8px; vertical-align: 6px; }
+a.footy .f-txt { grid-column: 1 / -1; font-size: 15px; color: var(--muted); margin: 2px 0 8px; }
+a.footy .f-pista { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13px; font-weight: 600; min-width: 0; }
+a.footy .f-pista i { font-style: normal; padding: 4px 9px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); white-space: nowrap; }
+a.footy .f-pista em { font-style: normal; color: var(--muted); }
+a.footy .f-btn { padding: 10px 16px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 15px; white-space: nowrap; }
+@media (max-width: 980px) {
+  .hero .wrap.con-juego { display: block; }
+  a.footy { margin: 16px 0 14px; padding: 12px 14px; gap: 2px 12px; }
+  a.footy .f-kick { font-size: 11px; }
+  a.footy .f-tit { grid-column: 1; font-size: 30px; }
+  a.footy .f-tit small { display: none; }
+  a.footy .f-btn { grid-column: 2; grid-row: 2 / 4; align-self: center; }
+  a.footy .f-txt { grid-column: 1; font-size: 13px; margin: 0; }
+  a.footy .f-pista { display: none; }
+}
 /* Talles con un toque */
 .talles-rapidos { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 16px; }
 .talles-rapidos > span { font-size: 14px; color: var(--muted); margin-right: 2px; }
@@ -508,15 +529,41 @@ dialog.alerta::backdrop { background: rgba(5,7,10,.72); }
 </header>
 
 <section class="hero">
-  <div class="wrap">
+  <div class="wrap" id="hero-wrap">
+  <div class="hero-txt">
     <h1 id="hero-tit">Todas las camisetas, todas las tiendas, un solo lugar.</h1>
     <p id="hero-sub">Compará precios y talles en tiendas oficiales y multimarca.</p>
-    <a class="al-juego" id="al-juego" href="/juego/?utm_source=home&amp;utm_medium=boton"><b>Juego del día:</b> adiviná el jugador →</a>
     <p class="aviso-rep" id="aviso-col" hidden><b>Estás viendo colección.</b> Camisetas originales de época, de utilería o usadas en partido. Cada una es una pieza única: antes de comprar, mirá el estado y las medidas en la tienda.</p>
     <p class="aviso-rep" id="aviso-rep" hidden><b>Estás viendo réplicas.</b> No son camisetas oficiales del club. Además del precio, fijate la versión: industria nacional, importada hincha o versión jugador.</p>
     <div class="talles-rapidos" id="talles-rapidos" role="group" aria-label="Tu talle"></div>
   </div>
+  <a class="footy" id="al-juego" href="/juego/?utm_source=home&amp;utm_medium=banner" hidden>
+    <span class="f-kick">Nuevo · Juego diario</span>
+    <span class="f-tit">Footy</span>
+    <span class="f-txt" id="footy-txt">¿Sacás al jugador solo por sus clubes? 5 de Argentina por día.</span>
+    <span class="f-pista" aria-hidden="true"><i>River</i><i>Spartak Moscú</i><i>Burdeos</i><em>… ¿quién es?</em></span>
+    <span class="f-btn" id="footy-btn">Jugar →</span>
+  </a>
+  </div>
 </section>
+<script>
+/* Tarjeta de Footy: solo en Oficiales. Si ya jugó hoy, muestra su puntaje en vez de la invitación. */
+(function(){
+  var a=document.getElementById("al-juego"); if(!a||/^\/(replicas|coleccion)\//.test(location.pathname)) return;
+  a.hidden=false; document.getElementById("hero-wrap").classList.add("con-juego");
+  try{
+    var hoy=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Argentina/Buenos_Aires",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+    var d=((JSON.parse(localStorage.getItem("vestuario_juego_v1"))||{}).dias||{})[hoy], n=d&&d.r?d.r.length:0;
+    if(n>=5){
+      document.getElementById("footy-txt").textContent="Hoy hiciste "+d.r.reduce(function(x,y){return x+y;},0)+"/500. Mañana hay 5 jugadores nuevos.";
+      document.getElementById("footy-btn").textContent="Ver mi resultado";
+    }else if(n>0){
+      document.getElementById("footy-txt").textContent="Te falta"+(5-n>1?"n ":" ")+(5-n)+" jugador"+(5-n>1?"es":"")+" de hoy.";
+      document.getElementById("footy-btn").textContent="Seguir →";
+    }
+  }catch(e){}
+})();
+</script>
 
 <!--destacados:ini--><style>.en-juego{padding:4px 0 14px}.en-juego .eyebrow{margin:0 0 8px}.en-juego ul{display:flex;gap:8px;overflow-x:auto;list-style:none;padding:0 0 4px;margin:0;scrollbar-width:none}.en-juego ul::-webkit-scrollbar{display:none}.en-juego a{display:flex;flex-direction:column;gap:2px;white-space:nowrap;border:1px solid var(--line);border-radius:6px;padding:8px 14px;text-decoration:none;color:var(--ink)}.en-juego a:hover{border-color:var(--accent)}.en-juego b{font-weight:700}.en-juego span{font-size:13px;color:var(--accent)}</style><section class="en-juego" aria-label="Final del Clausura · sábado 12 de diciembre"><div class="wrap"><p class="eyebrow">Final del Clausura · sábado 12 de diciembre</p><ul><li><a href="/river/"><b>River</b><span>desde $55.999</span></a></li><li><a href="/rosario-central/"><b>Rosario Central</b><span>desde $78.999</span></a></li></ul></div></section><!--destacados:fin-->
 <section class="destacada" id="destacada" aria-label="La baja del día"></section>
