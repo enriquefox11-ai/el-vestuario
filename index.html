@@ -357,6 +357,9 @@ details.tiendas[open] summary::after { transform: rotate(-90deg); }
   font-size: clamp(38px, 6vw, 68px); line-height: .95; margin: 0 0 10px; max-width: 18ch;
 }
 .hero p { margin: 0; color: var(--muted); font-size: 18px; }
+.hero a.al-juego { display: inline-block; white-space: nowrap; margin-top: 12px; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 600; }
+.hero a.al-juego:hover { border-color: var(--accent); }
+.hero a.al-juego b { color: var(--accent); }
 /* Talles con un toque */
 .talles-rapidos { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 16px; }
 .talles-rapidos > span { font-size: 14px; color: var(--muted); margin-right: 2px; }
@@ -508,6 +511,7 @@ dialog.alerta::backdrop { background: rgba(5,7,10,.72); }
   <div class="wrap">
     <h1 id="hero-tit">Todas las camisetas, todas las tiendas, un solo lugar.</h1>
     <p id="hero-sub">Compará precios y talles en tiendas oficiales y multimarca.</p>
+    <a class="al-juego" id="al-juego" href="/juego/?utm_source=home&amp;utm_medium=boton"><b>Juego del día:</b> adiviná el jugador →</a>
     <p class="aviso-rep" id="aviso-col" hidden><b>Estás viendo colección.</b> Camisetas originales de época, de utilería o usadas en partido. Cada una es una pieza única: antes de comprar, mirá el estado y las medidas en la tienda.</p>
     <p class="aviso-rep" id="aviso-rep" hidden><b>Estás viendo réplicas.</b> No son camisetas oficiales del club. Además del precio, fijate la versión: industria nacional, importada hincha o versión jugador.</p>
     <div class="talles-rapidos" id="talles-rapidos" role="group" aria-label="Tu talle"></div>
@@ -1657,7 +1661,7 @@ window.VITRINA = {"fecha":"2026-12-09","tiendas":{"dexter":"Dexter","stockcenter
     <p>${COLECCION ? "Camisetas de colección: originales de época, usadas o de utilería. Son piezas únicas y el estado lo informa cada tienda. Solo mostramos las que siguen a la venta." : REPLICAS ? "Estas camisetas son réplicas: no son productos oficiales de los clubes. Solo mostramos las que tienen stock." : "Solo mostramos camisetas originales con stock."} Precios de lista de cada tienda, sin envío. Las promos bancarias y las cuotas se muestran aparte, por tienda.</p>
     ${COLECCION || REPLICAS ? "" : `<p>El Vestuario no vende camisetas: te lleva a la tienda. Con algunas tiendas tenemos un acuerdo de afiliados y podemos cobrar una comisión si comprás desde nuestro link. Eso no cambia el precio que pagás ni el orden: la más barata va siempre primero.</p>`}
     <p>Si seguís una camiseta o una búsqueda, usamos tu mail solo para avisarte de eso. No lo compartimos con nadie y te das de baja con un clic desde cualquier aviso.</p>
-    <p><a href="${CANAL_WPP}" target="_blank" rel="noopener" style="color:inherit" data-canal="pie">Canal de WhatsApp</a> · <a href="https://www.instagram.com/elvestuario.app/" target="_blank" rel="noopener" style="color:inherit">Instagram</a> · <a href="/privacidad/" style="color:inherit">Privacidad</a></p>${window.META_PIXEL ? `
+    <p><a href="/juego/?utm_source=home&amp;utm_medium=pie" style="color:inherit">Juego del día</a> · <a href="${CANAL_WPP}" target="_blank" rel="noopener" style="color:inherit" data-canal="pie">Canal de WhatsApp</a> · <a href="https://www.instagram.com/elvestuario.app/" target="_blank" rel="noopener" style="color:inherit">Instagram</a> · <a href="/privacidad/" style="color:inherit">Privacidad</a></p>${window.META_PIXEL ? `
     <p>Medimos las visitas de forma anónima para mejorar la página y saber qué anuncios funcionan (PostHog y Meta).</p>` : ""}`;
 
   $("pie-tienda").addEventListener("click", () => ph("contacto_tienda"));
