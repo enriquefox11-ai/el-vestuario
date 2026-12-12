@@ -9,56 +9,128 @@
 
 ## Precios de hoy
 
-- [Camiseta Titular 2026 · Blanca de Argentina](https://elvestuario.app/argentina/titular-2026-azul/): desde $118.999 en Digital Sport
-- [Camiseta Titular 26/27 de Boca](https://elvestuario.app/boca/titular-26-27-azul-mujer/): desde $149.999 en Digital Sport
-- [Camiseta Titular 2026 de River](https://elvestuario.app/river/titular-26-27/): desde $159.999 en 2 tiendas
-- [Camiseta Titular 26/27 de Independiente](https://elvestuario.app/independiente/titular-26-27/): desde $169.999 en 2 tiendas
+- [Camiseta Titular Messi 26/27 de Argentina](https://elvestuario.app/argentina/titular-messi-26-27/): desde $159.999 en 6 tiendas
+- [Camiseta Titular 26/27 · Azul de Boca](https://elvestuario.app/boca/titular-26-27/): desde $159.999 en 6 tiendas
+- [Camiseta Titular 26/27 de River](https://elvestuario.app/river/titular-26-27/): desde $159.999 en 7 tiendas
+- [Camiseta Titular 26/27 · Con sponsor Roja de Independiente](https://elvestuario.app/independiente/titular-26-27/): desde $152.999 en Sporting
+- [Camiseta Titular Stadium 2026 de Racing](https://elvestuario.app/racing/titular-stadium-2026/): desde $149.999 en 4 tiendas
+- [Camiseta Titular 2026 de San Lorenzo](https://elvestuario.app/san-lorenzo/titular-2026/): desde $111.749 en On Sports
 
 ## Clubes argentinos
 
-- [Camisetas de Boca](https://elvestuario.app/boca/): 19 modelos, desde $97.999
-- [Camisetas de River](https://elvestuario.app/river/): 18 modelos, desde $88.999
-- [Camisetas de Independiente](https://elvestuario.app/independiente/): 19 modelos, desde $39.999
-- [Camisetas de Racing](https://elvestuario.app/racing/): 5 modelos, desde $149.999
-- [Camisetas de San Lorenzo](https://elvestuario.app/san-lorenzo/): 13 modelos, desde $69.600
-- [Camisetas de Vélez](https://elvestuario.app/velez/): 3 modelos, desde $99.359
-- [Camisetas de Rosario Central](https://elvestuario.app/rosario-central/): 11 modelos, desde $78.999
+- [Camisetas de Boca](https://elvestuario.app/boca/): 67 modelos, desde $39.990
+- [Camisetas de River](https://elvestuario.app/river/): 70 modelos, desde $55.999
+- [Camisetas de Independiente](https://elvestuario.app/independiente/): 62 modelos, desde $32.999
+- [Camisetas de Racing](https://elvestuario.app/racing/): 23 modelos, desde $39.990
+- [Camisetas de San Lorenzo](https://elvestuario.app/san-lorenzo/): 28 modelos, desde $34.999
+- [Camisetas de Estudiantes](https://elvestuario.app/estudiantes/): 23 modelos, desde $55.999
+- [Camisetas de Vélez](https://elvestuario.app/velez/): 7 modelos, desde $79.199
+- [Camisetas de Rosario Central](https://elvestuario.app/rosario-central/): 5 modelos, desde $78.999
 - [Camisetas de Newell's](https://elvestuario.app/newells/): 2 modelos, desde $74.999
-- [Camisetas de Talleres](https://elvestuario.app/talleres/): 11 modelos, desde $99.900
-- [Camisetas de Lanús](https://elvestuario.app/lanus/): 3 modelos, desde $119.900
-- [Camisetas de Argentinos](https://elvestuario.app/argentinos/): 14 modelos, desde $39.000
-- [Camisetas de Huracán](https://elvestuario.app/huracan/): 4 modelos, desde $55.799
-- [Camisetas de Tigre](https://elvestuario.app/tigre/): 3 modelos, desde $55.799
-- [Camisetas de Platense](https://elvestuario.app/platense/): 1 modelo, desde $159.999
-- [Camisetas de Banfield](https://elvestuario.app/banfield/): 2 modelos, desde $128.799
-- [Camisetas de Atlético Tucumán](https://elvestuario.app/atletico-tucuman/): 2 modelos, desde $69.999
+- [Camisetas de Talleres](https://elvestuario.app/talleres/): 37 modelos, desde $49.990
+- [Camisetas de Lanús](https://elvestuario.app/lanus/): 22 modelos, desde $19.990
+- [Camisetas de Argentinos](https://elvestuario.app/argentinos/): 17 modelos, desde $39.000
+- [Camisetas de Huracán](https://elvestuario.app/huracan/): 25 modelos, desde $34.990
+- [Camisetas de Tigre](https://elvestuario.app/tigre/): 17 modelos, desde $34.990
+- [Camisetas de Platense](https://elvestuario.app/platense/): 17 modelos, desde $46.399
+- [Camisetas de Aldosivi](https://elvestuario.app/aldosivi/): 5 modelos, desde $87.999
+- [Camisetas de Banfield](https://elvestuario.app/banfield/): 5 modelos, desde $64.680
+- [Camisetas de Atlético Tucumán](https://elvestuario.app/atletico-tucuman/): 19 modelos, desde $29.990
+- [Camisetas de San Martín (T)](https://elvestuario.app/san-martin-tucuman/): 9 modelos, desde $77.699
+- [Camisetas de Barracas Central](https://elvestuario.app/barracas/): 13 modelos, desde $25.000
+- [Camisetas de Belgrano](https://elvestuario.app/belgrano/): 4 modelos, desde $59.990
+- [Camisetas de Defensa y Justicia](https://elvestuario.app/defensa/): 3 modelos, desde $99.990
+- [Camisetas de Gimnasia](https://elvestuario.app/gimnasia/): 13 modelos, desde $86.990
+- [Camisetas de Gimnasia (Mza)](https://elvestuario.app/gimnasia-mendoza/): 2 modelos, desde $69.990
+- [Camisetas de Estudiantes (RC)](https://elvestuario.app/estudiantes-rc/): 4 modelos, desde $42.300
+- [Camisetas de Ind. Rivadavia](https://elvestuario.app/independiente-rivadavia/): 13 modelos, desde $75.000
+- [Camisetas de Agropecuario](https://elvestuario.app/agropecuario/): 1 modelo, desde $49.999
+- [Camisetas de Almirante Brown](https://elvestuario.app/almirante-brown/): 7 modelos, desde $34.990
+- [Camisetas de Alvarado](https://elvestuario.app/alvarado/): 2 modelos, desde $39.990
+- [Camisetas de Argentino de Quilmes](https://elvestuario.app/argentino-quilmes/): 3 modelos, desde $29.990
+- [Camisetas de Brown de Adrogué](https://elvestuario.app/brown-adrogue/): 1 modelo, desde $44.990
+- [Camisetas de Camioneros](https://elvestuario.app/camioneros/): 2 modelos, desde $34.990
+- [Camisetas de Central Córdoba (R)](https://elvestuario.app/central-cordoba-rosario/): 1 modelo, desde $91.900
+- [Camisetas de Central Norte](https://elvestuario.app/central-norte/): 8 modelos, desde $49.999
+- [Camisetas de Centro Español](https://elvestuario.app/centro-espanol/): 1 modelo, desde $43.990
+- [Camisetas de Chacarita](https://elvestuario.app/chacarita/): 14 modelos, desde $39.990
+- [Camisetas de Chaco For Ever](https://elvestuario.app/chaco-for-ever/): 3 modelos, desde $49.990
+- [Camisetas de Defensores de Belgrano](https://elvestuario.app/defensores-belgrano/): 5 modelos, desde $39.990
+- [Camisetas de Deportivo Armenio](https://elvestuario.app/deportivo-armenio/): 3 modelos, desde $59.990
+- [Camisetas de Deportivo Madryn](https://elvestuario.app/deportivo-madryn/): 4 modelos, desde $54.600
+- [Camisetas de Deportivo Maipú](https://elvestuario.app/deportivo-maipu/): 2 modelos, desde $75.990
+- [Camisetas de Deportivo Merlo](https://elvestuario.app/deportivo-merlo/): 4 modelos, desde $32.800
+- [Camisetas de Deportivo Morón](https://elvestuario.app/deportivo-moron/): 2 modelos, desde $87.500
+- [Camisetas de Dock Sud](https://elvestuario.app/dock-sud/): 13 modelos, desde $44.990
+- [Camisetas de Estudiantes (BA)](https://elvestuario.app/estudiantes-caseros/): 2 modelos, desde $99.990
+- [Camisetas de Atlanta](https://elvestuario.app/atlanta/): 5 modelos, desde $40.000
+- [Camisetas de Excursionistas](https://elvestuario.app/excursionistas/): 6 modelos, desde $33.000
+- [Camisetas de Ferro](https://elvestuario.app/ferro/): 5 modelos, desde $88.100
+- [Camisetas de Gimnasia (Jujuy)](https://elvestuario.app/gimnasia-jujuy/): 3 modelos, desde $49.600
+- [Camisetas de Godoy Cruz](https://elvestuario.app/godoy-cruz/): 1 modelo, desde $91.900
+- [Camisetas de Guillermo Brown](https://elvestuario.app/guillermo-brown/): 1 modelo, desde $99.990
+- [Camisetas de Ituzaingó](https://elvestuario.app/ituzaingo/): 3 modelos, desde $45.000
+- [Camisetas de Juventud Antoniana](https://elvestuario.app/juventud-antoniana/): 2 modelos, desde $91.900
+- [Camisetas de Laferrere](https://elvestuario.app/laferrere/): 2 modelos, desde $61.990
+- [Camisetas de Lamadrid](https://elvestuario.app/lamadrid/): 2 modelos, desde $65.990
+- [Camisetas de Los Andes](https://elvestuario.app/los-andes/): 5 modelos, desde $35.000
+- [Camisetas de Lugano](https://elvestuario.app/lugano/): 1 modelo, desde $35.000
+- [Camisetas de Luján](https://elvestuario.app/lujan/): 2 modelos, desde $35.000
+- [Camisetas de Midland](https://elvestuario.app/midland/): 5 modelos, desde $65.000
+- [Camisetas de Muñiz](https://elvestuario.app/muniz/): 1 modelo, desde $35.000
+- [Camisetas de Nueva Chicago](https://elvestuario.app/nueva-chicago/): 7 modelos, desde $39.990
+- [Camisetas de Quilmes](https://elvestuario.app/quilmes/): 4 modelos, desde $39.990
+- [Camisetas de Sacachispas](https://elvestuario.app/sacachispas/): 7 modelos, desde $35.000
+- [Camisetas de San Martín (Burzaco)](https://elvestuario.app/san-martin-burzaco/): 7 modelos, desde $39.990
+- [Camisetas de San Martín (SJ)](https://elvestuario.app/san-martin-sj/): 1 modelo, desde $29.999
+- [Camisetas de San Miguel](https://elvestuario.app/san-miguel/): 1 modelo, desde $34.990
+- [Camisetas de San Telmo](https://elvestuario.app/san-telmo/): 3 modelos, desde $79.990
+- [Camisetas de Sportivo Italiano](https://elvestuario.app/sportivo-italiano/): 9 modelos, desde $45.990
+- [Camisetas de Temperley](https://elvestuario.app/temperley/): 4 modelos, desde $45.000
+- [Camisetas de Tristán Suárez](https://elvestuario.app/tristan-suarez/): 2 modelos, desde $99.990
 
 ## Selecciones
 
-- [Camisetas de Argentina](https://elvestuario.app/argentina/): 19 modelos, desde $58.999
-- [Camisetas de Alemania](https://elvestuario.app/alemania/): 4 modelos, desde $68.999
-- [Camisetas de España](https://elvestuario.app/espana/): 3 modelos, desde $98.999
-- [Camisetas de Italia](https://elvestuario.app/italia/): 4 modelos, desde $98.999
-- [Camisetas de Uruguay](https://elvestuario.app/uruguay/): 2 modelos, desde $98.999
-- [Camisetas de México](https://elvestuario.app/mexico/): 1 modelo, desde $98.999
+- [Camisetas de Argentina](https://elvestuario.app/argentina/): 29 modelos, desde $58.999
+- [Camisetas de Brasil](https://elvestuario.app/brasil/): 1 modelo, desde $134.999
+- [Camisetas de Alemania](https://elvestuario.app/alemania/): 6 modelos, desde $68.999
+- [Camisetas de España](https://elvestuario.app/espana/): 6 modelos, desde $71.359
+- [Camisetas de Italia](https://elvestuario.app/italia/): 5 modelos, desde $83.999
+- [Camisetas de Portugal](https://elvestuario.app/portugal/): 3 modelos, desde $129.999
+- [Camisetas de Inglaterra](https://elvestuario.app/inglaterra/): 1 modelo, desde $134.999
+- [Camisetas de Países Bajos](https://elvestuario.app/paises-bajos/): 1 modelo, desde $149.999
+- [Camisetas de Uruguay](https://elvestuario.app/uruguay/): 4 modelos, desde $98.999
+- [Camisetas de Colombia](https://elvestuario.app/colombia/): 1 modelo, desde $219.999
+- [Camisetas de México](https://elvestuario.app/mexico/): 2 modelos, desde $98.999
 
 ## Clubes del exterior
 
-- [Camisetas de Barcelona](https://elvestuario.app/barcelona/): 1 modelo, desde $149.999
-- [Camisetas de Real Madrid](https://elvestuario.app/real-madrid/): 3 modelos, desde $119.999
-- [Camisetas de Inter Miami](https://elvestuario.app/inter-miami/): 2 modelos, desde $83.999
-- [Camisetas de Manchester City](https://elvestuario.app/manchester-city/): 5 modelos, desde $59.999
-- [Camisetas de Manchester United](https://elvestuario.app/manchester-united/): 7 modelos, desde $98.999
-- [Camisetas de Liverpool](https://elvestuario.app/liverpool/): 5 modelos, desde $129.999
-- [Camisetas de Arsenal](https://elvestuario.app/arsenal/): 1 modelo, desde $239.999
-- [Camisetas de Tottenham](https://elvestuario.app/tottenham/): 2 modelos, desde $149.999
-- [Camisetas de Atlético de Madrid](https://elvestuario.app/atletico-madrid/): 1 modelo, desde $149.999
-- [Camisetas de Bayern Múnich](https://elvestuario.app/bayern/): 3 modelos, desde $239.999
-- [Camisetas de Dortmund](https://elvestuario.app/dortmund/): 2 modelos, desde $64.999
-- [Camisetas de Milan](https://elvestuario.app/milan/): 5 modelos, desde $95.999
-- [Camisetas de Inter](https://elvestuario.app/inter/): 3 modelos, desde $139.999
-- [Camisetas de Juventus](https://elvestuario.app/juventus/): 4 modelos, desde $149.999
+- [Camisetas de Barcelona](https://elvestuario.app/barcelona/): 4 modelos, desde $104.999
+- [Camisetas de Real Madrid](https://elvestuario.app/real-madrid/): 8 modelos, desde $89.999
+- [Camisetas de Inter Miami](https://elvestuario.app/inter-miami/): 7 modelos, desde $54.999
+- [Camisetas de Manchester City](https://elvestuario.app/manchester-city/): 14 modelos, desde $59.999
+- [Camisetas de Manchester United](https://elvestuario.app/manchester-united/): 8 modelos, desde $98.999
+- [Camisetas de Liverpool](https://elvestuario.app/liverpool/): 9 modelos, desde $112.499
+- [Camisetas de Arsenal](https://elvestuario.app/arsenal/): 2 modelos, desde $129.999
+- [Camisetas de Chelsea](https://elvestuario.app/chelsea/): 2 modelos, desde $104.999
+- [Camisetas de Tottenham](https://elvestuario.app/tottenham/): 2 modelos, desde $104.999
+- [Camisetas de Atlético de Madrid](https://elvestuario.app/atletico-madrid/): 6 modelos, desde $104.999
+- [Camisetas de Bayern Múnich](https://elvestuario.app/bayern/): 4 modelos, desde $129.999
+- [Camisetas de Dortmund](https://elvestuario.app/dortmund/): 3 modelos, desde $64.999
+- [Camisetas de Milan](https://elvestuario.app/milan/): 11 modelos, desde $63.999
+- [Camisetas de Inter](https://elvestuario.app/inter/): 5 modelos, desde $104.999
+- [Camisetas de Juventus](https://elvestuario.app/juventus/): 7 modelos, desde $104.999
 - [Camisetas de PSG](https://elvestuario.app/psg/): 1 modelo, desde $149.999
+
+## Por precio
+
+- [Camisetas de fútbol por menos de $60.000](https://elvestuario.app/camisetas-por-menos-de-60000/)
+- [Camisetas de fútbol por menos de $80.000](https://elvestuario.app/camisetas-por-menos-de-80000/)
+- [Camisetas de fútbol por menos de $100.000](https://elvestuario.app/camisetas-por-menos-de-100000/)
+
+## Informe
+
+- [Informe de precios: cuánto cambia el precio de una misma camiseta según la tienda](https://elvestuario.app/informe-precios/)
 
 ## Más
 
