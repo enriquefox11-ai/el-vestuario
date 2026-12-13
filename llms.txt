@@ -18,17 +18,17 @@
 
 ## Clubes argentinos
 
-- [Camisetas de Boca](https://elvestuario.app/boca/): 67 modelos, desde $39.990
-- [Camisetas de River](https://elvestuario.app/river/): 70 modelos, desde $55.999
-- [Camisetas de Independiente](https://elvestuario.app/independiente/): 62 modelos, desde $32.999
-- [Camisetas de Racing](https://elvestuario.app/racing/): 23 modelos, desde $39.990
-- [Camisetas de San Lorenzo](https://elvestuario.app/san-lorenzo/): 28 modelos, desde $34.999
-- [Camisetas de Estudiantes](https://elvestuario.app/estudiantes/): 23 modelos, desde $55.999
+- [Camisetas de Boca](https://elvestuario.app/boca/): 66 modelos, desde $39.990
+- [Camisetas de River](https://elvestuario.app/river/): 69 modelos, desde $55.999
+- [Camisetas de Independiente](https://elvestuario.app/independiente/): 61 modelos, desde $32.999
+- [Camisetas de Racing](https://elvestuario.app/racing/): 21 modelos, desde $69.999
+- [Camisetas de San Lorenzo](https://elvestuario.app/san-lorenzo/): 26 modelos, desde $34.999
+- [Camisetas de Estudiantes](https://elvestuario.app/estudiantes/): 21 modelos, desde $55.999
 - [Camisetas de Vélez](https://elvestuario.app/velez/): 7 modelos, desde $79.199
 - [Camisetas de Rosario Central](https://elvestuario.app/rosario-central/): 5 modelos, desde $78.999
 - [Camisetas de Newell's](https://elvestuario.app/newells/): 2 modelos, desde $74.999
 - [Camisetas de Talleres](https://elvestuario.app/talleres/): 37 modelos, desde $49.990
-- [Camisetas de Lanús](https://elvestuario.app/lanus/): 22 modelos, desde $19.990
+- [Camisetas de Lanús](https://elvestuario.app/lanus/): 20 modelos, desde $19.990
 - [Camisetas de Argentinos](https://elvestuario.app/argentinos/): 17 modelos, desde $39.000
 - [Camisetas de Huracán](https://elvestuario.app/huracan/): 25 modelos, desde $34.990
 - [Camisetas de Tigre](https://elvestuario.app/tigre/): 17 modelos, desde $34.990
@@ -38,7 +38,7 @@
 - [Camisetas de Atlético Tucumán](https://elvestuario.app/atletico-tucuman/): 19 modelos, desde $29.990
 - [Camisetas de San Martín (T)](https://elvestuario.app/san-martin-tucuman/): 9 modelos, desde $77.699
 - [Camisetas de Barracas Central](https://elvestuario.app/barracas/): 13 modelos, desde $25.000
-- [Camisetas de Belgrano](https://elvestuario.app/belgrano/): 4 modelos, desde $59.990
+- [Camisetas de Belgrano](https://elvestuario.app/belgrano/): 5 modelos, desde $59.990
 - [Camisetas de Defensa y Justicia](https://elvestuario.app/defensa/): 3 modelos, desde $99.990
 - [Camisetas de Gimnasia](https://elvestuario.app/gimnasia/): 13 modelos, desde $86.990
 - [Camisetas de Gimnasia (Mza)](https://elvestuario.app/gimnasia-mendoza/): 2 modelos, desde $69.990
@@ -73,7 +73,7 @@
 - [Camisetas de Juventud Antoniana](https://elvestuario.app/juventud-antoniana/): 2 modelos, desde $91.900
 - [Camisetas de Laferrere](https://elvestuario.app/laferrere/): 2 modelos, desde $61.990
 - [Camisetas de Lamadrid](https://elvestuario.app/lamadrid/): 2 modelos, desde $65.990
-- [Camisetas de Los Andes](https://elvestuario.app/los-andes/): 5 modelos, desde $35.000
+- [Camisetas de Los Andes](https://elvestuario.app/los-andes/): 4 modelos, desde $35.000
 - [Camisetas de Lugano](https://elvestuario.app/lugano/): 1 modelo, desde $35.000
 - [Camisetas de Luján](https://elvestuario.app/lujan/): 2 modelos, desde $35.000
 - [Camisetas de Midland](https://elvestuario.app/midland/): 5 modelos, desde $65.000
@@ -91,7 +91,7 @@
 
 ## Selecciones
 
-- [Camisetas de Argentina](https://elvestuario.app/argentina/): 29 modelos, desde $58.999
+- [Camisetas de Argentina](https://elvestuario.app/argentina/): 28 modelos, desde $58.999
 - [Camisetas de Brasil](https://elvestuario.app/brasil/): 1 modelo, desde $134.999
 - [Camisetas de Alemania](https://elvestuario.app/alemania/): 6 modelos, desde $68.999
 - [Camisetas de España](https://elvestuario.app/espana/): 6 modelos, desde $71.359
@@ -110,7 +110,7 @@
 - [Camisetas de Inter Miami](https://elvestuario.app/inter-miami/): 7 modelos, desde $54.999
 - [Camisetas de Manchester City](https://elvestuario.app/manchester-city/): 14 modelos, desde $59.999
 - [Camisetas de Manchester United](https://elvestuario.app/manchester-united/): 8 modelos, desde $98.999
-- [Camisetas de Liverpool](https://elvestuario.app/liverpool/): 9 modelos, desde $112.499
+- [Camisetas de Liverpool](https://elvestuario.app/liverpool/): 8 modelos, desde $112.499
 - [Camisetas de Arsenal](https://elvestuario.app/arsenal/): 2 modelos, desde $129.999
 - [Camisetas de Chelsea](https://elvestuario.app/chelsea/): 2 modelos, desde $104.999
 - [Camisetas de Tottenham](https://elvestuario.app/tottenham/): 2 modelos, desde $104.999
