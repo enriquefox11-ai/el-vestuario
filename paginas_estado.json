@@ -171,7 +171,7 @@
    }
   },
   "argentina/arquero-2026-titular": {
-   "hash": "256aad7237066cabecf24d4b821b3e9351eb6986",
+   "hash": "d5184fae54c05055fa2fcd43075d9f5443d8a575",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -371,12 +371,12 @@
    }
   },
   "boca": {
-   "hash": "641bb1a39f67e61a174fd3aca89f50c33516115b",
+   "hash": "21fcd158c1e345f4abc603592659f5425ad4d24c",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15"
   },
   "boca/mujer": {
-   "hash": "d2946b20c88114c5bcd0b9918c77b9d194e5ba6e",
+   "hash": "b88a93e88e8d1fd1ac309662dfc3c33237386f87",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15"
   },
@@ -386,12 +386,12 @@
    "visto": "2026-12-15"
   },
   "boca/2026-27": {
-   "hash": "24c71ff819d7e037cdef87184aec667f88563e64",
+   "hash": "4c30277b6dfaded9ba73fddfe886a3630bd12c62",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15"
   },
   "boca/2025-26": {
-   "hash": "bfa1e4bc1b509c765333dc6a5b1dba34a3a657fe",
+   "hash": "85b4a32355a296c466342c4f0f519dcc15e2b279",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15"
   },
@@ -401,12 +401,12 @@
    "visto": "2026-12-15"
   },
   "boca/baratas": {
-   "hash": "1ff96978781e9b5a2b5fe093cf60495554c3e254",
-   "lastmod": "2026-12-14",
+   "hash": "161256cc79c0da10569779cd2cb3ce0797a4bc48",
+   "lastmod": "2026-12-15",
    "visto": "2026-12-15"
   },
   "boca/titular-26-27": {
-   "hash": "ac66a017ba30f1b89a461b21ab6b9cfee31c24bf",
+   "hash": "25f59d24d48c6d3a14ab3fa332afb165e26b5473",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -426,17 +426,17 @@
    }
   },
   "boca/alternativa-originals-26-27": {
-   "hash": "1906bed37d4477bc3e0e05c48504ab1d4765b5de",
+   "hash": "5b8e8117146279442f5a0dfdf165746f076a1bb6",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
     "ruta": "boca/alternativa-originals-26-27",
     "club": "boca",
-    "nombre": "Alternativa 26/27"
+    "nombre": "Alternativa Originals 26/27"
    }
   },
   "boca/titular-26-27-version-jugador": {
-   "hash": "461917444f84b49b8f77cdf0513f870cc3303890",
+   "hash": "e12702de5abd621d74abcbdd7d0153163732719a",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -446,7 +446,7 @@
    }
   },
   "boca/tercera-2026-mujer": {
-   "hash": "5bab517907310df942c8c1025879b95dc25d1d63",
+   "hash": "8bf9466cddf76b3dfcb0306f0d5cdd04fa430112",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -456,7 +456,7 @@
    }
   },
   "boca/tercera-25-26": {
-   "hash": "9ec1ad066781861684957916afd76faadd4f88fe",
+   "hash": "1f4267de6e057a7dd4d6496f6392b93905af0a46",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -466,7 +466,7 @@
    }
   },
   "boca/aniversario-2025": {
-   "hash": "8fde6c54009458cd214d5dc5325a4da6d9467207",
+   "hash": "f1d64d041d7bb1c7a3e5bce5e956b0a7b417b203",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -476,7 +476,7 @@
    }
   },
   "boca/aniversario-2025-modelo-kh2160": {
-   "hash": "5df18534c667f657eeca41543734e75cadcd0484",
+   "hash": "469724faf9cc1e73c1ce5f40f0d9fdb0c50ec4de",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -486,7 +486,7 @@
    }
   },
   "boca/tercera-25-26-alternativa-2-blanca": {
-   "hash": "43cd6176197098133063389e422a721a1fb980a4",
+   "hash": "c19f49ee4e88277379fa45dc0444443bb38b65ae",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -496,7 +496,7 @@
    }
   },
   "boca/alternativa-stadium-26-27": {
-   "hash": "e186c593a40a02cef7b8b6d1b823b71c6fc25da3",
+   "hash": "f21746219c1b31e178e751daa5e6e6e588372c44",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -506,7 +506,7 @@
    }
   },
   "boca/titular-26-27-azul-mujer": {
-   "hash": "8639f14346f77c91687314c91f0facad579fee3a",
+   "hash": "48d17c874d32af75f65683bc4728bfef1662da5b",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -516,7 +516,7 @@
    }
   },
   "boca/tercera-25-26-version-jugador": {
-   "hash": "fd67202943bf256993622872ab74c30d5c2de4ff",
+   "hash": "fc00d889bde70eafae09aad8b0b0e14adce7560d",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -546,7 +546,7 @@
    }
   },
   "boca/tercera-25-26-mujer": {
-   "hash": "f47e903bca54379d73bf36363a17304d8c0cc027",
+   "hash": "0d965efa768be5f5277df42c9d691b9ab4a39f46",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -556,7 +556,7 @@
    }
   },
   "boca/pre-partido-26-27": {
-   "hash": "11bde74043c7dddbfb2e7b7f8520de093dcb0e75",
+   "hash": "e25d1700b0721f13e781dbc490d7fb450b06d06f",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -566,7 +566,7 @@
    }
   },
   "boca/eqt": {
-   "hash": "547fce7e2cbc91062b86704324f963f78c86eaf4",
+   "hash": "4461f55c0f346294c955ec0deaf4c1281222e87b",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -576,7 +576,7 @@
    }
   },
   "boca/entrenamiento-tiro-26-27": {
-   "hash": "e80580532ab3ce0f2ddf7a67791e40058c38ec59",
+   "hash": "79fe22569288383bc736ba0014f5dd4cabad4635",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -586,7 +586,7 @@
    }
   },
   "boca/tiro-sin-mangas-26-27": {
-   "hash": "09849ea6b9b0f60bf8a7df224bbf8c4b6a4ee5e0",
+   "hash": "9fc53ffbbf0f059eec2deaffd2836c59d1d37c26",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -626,7 +626,7 @@
    }
   },
   "boca/titular-26-27-manga-larga": {
-   "hash": "e27121de74e8feef781ecb32967d2c5b3e2aa7ac",
+   "hash": "6bf1ee564b455948bee8690d790faf18f7d10303",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -636,7 +636,7 @@
    }
   },
   "boca/arquero-26-27": {
-   "hash": "12ea5b58721c43de6f5ecf2c63d2278a8c754692",
+   "hash": "7fa9cfc08d931a654d7e39184412ea744f79decb",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -656,7 +656,7 @@
    }
   },
   "boca/alternativa-25-26-mujer": {
-   "hash": "7d6269c743a4c5761cddea796b92e2c144a7cbdc",
+   "hash": "70bbcd65eb63b077a576c25b6e752d3defc8658b",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -666,7 +666,7 @@
    }
   },
   "boca/alternativa-originals-26-27-mujer": {
-   "hash": "c7adc04dedf11a5f3b1bcc762ba5a1e55578f5a2",
+   "hash": "bf9a862290b4c1510af43e24219556e2dcb36640",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -676,7 +676,7 @@
    }
   },
   "boca/alternativa-25-26": {
-   "hash": "f8639629801bdbf094f9f7a27f68493c41f97703",
+   "hash": "bb9c4090eb0358035712e49485e1d249fe25736f",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -696,7 +696,7 @@
    }
   },
   "boca/titular-26-27-version-jugador-manga-larga": {
-   "hash": "f83cd2dd7e35f9a021482f78e456ff7c5b694750",
+   "hash": "dcc737690310e348410ca27a6213c74b993c90b5",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -706,7 +706,7 @@
    }
   },
   "boca/arquero-25-26": {
-   "hash": "e4ffd6380f14da7373633c8f2ec5b10f55bf6099",
+   "hash": "cd6c51b5283ff3571cc7253f336eb56e75801835",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -716,7 +716,7 @@
    }
   },
   "boca/entrenamiento-tiro-25-26": {
-   "hash": "3b6c03dddf4a64a74952f1b5bfadbd9071784409",
+   "hash": "d5ace2c21915dbc48fd92cb6e5631d70d268f15a",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -726,7 +726,7 @@
    }
   },
   "boca/alternativa-pre-partido-tiro-25-26": {
-   "hash": "b7d8241e001cc7127f3ac435313d8f134c327e48",
+   "hash": "48a6dcd12ed689c109fc7e7d8be5a398c8cf9b5e",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -746,7 +746,7 @@
    }
   },
   "boca/pre-partido-25-26-manga-larga": {
-   "hash": "6dae8e7d0c3ee0cfe215cb20c94880458c137a0d",
+   "hash": "93ca95c06414ab8f96da1229b460fef17dcde2d0",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -756,7 +756,7 @@
    }
   },
   "boca/titular-24-25": {
-   "hash": "97daef90e6d791bcd504a6ad08faf14445aaf8de",
+   "hash": "f354848140872f7c840ea94d1d82b16098830290",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -766,17 +766,17 @@
    }
   },
   "boca/alternativa-25-26-azul-mujer": {
-   "hash": "a218f2bb90aafceeedade3e7e5bd11c5e7572786",
+   "hash": "4271a5c70ce8c183dbbe1a6ad531a8089abc69c3",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
     "ruta": "boca/alternativa-25-26-azul-mujer",
     "club": "boca",
-    "nombre": "Alternativa 25/26 · Azul"
+    "nombre": "Alternativa 25/26 · Azul Dorada"
    }
   },
   "boca/pre-partido-26-27-2": {
-   "hash": "68caf13d0a5cfdd226058e61378edfe21bc16e24",
+   "hash": "5cd7d5962a6b127c9633471df64b79cb397ed9b0",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -786,7 +786,7 @@
    }
   },
   "boca/arquero-originals-26-27": {
-   "hash": "1d69acfffdab9718d1c1ffa5d576b4b9b6b0eb45",
+   "hash": "4d2fed79d962291519132ad4fbc8a9671b08fea2",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -796,7 +796,7 @@
    }
   },
   "boca/alternativa-2026-version-jugador": {
-   "hash": "a050577ea02c7533f41230347a34aaf1cb05b0a8",
+   "hash": "9992378958299dff25e56f1458717ec1db457e08",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -806,7 +806,7 @@
    }
   },
   "boca/arquero-25-26-2": {
-   "hash": "9a030a2ed024bfb676fa8b5124d74dd8ad6284b5",
+   "hash": "15298dc04d9152e117c8965a81db52214ba73544",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -816,7 +816,7 @@
    }
   },
   "boca/titular-24-25-version-jugador": {
-   "hash": "d54334516ef10ae24cd9dc5ffc7d7e61dff0187f",
+   "hash": "7c7742d9ee6817e73712d97e218767e8abc6406f",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -826,7 +826,7 @@
    }
   },
   "boca/entrenamiento-tiro-2025": {
-   "hash": "f81ca75776e91dc0953c22bbcf158580e9fe0ff5",
+   "hash": "340e8cccc07fe0473a1fcf1ae3b8bb6faf61fbf3",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -836,7 +836,7 @@
    }
   },
   "boca/alternativa-26-27-version-jugador": {
-   "hash": "c7c69f485e0e57287df13d55be2c39913259b336",
+   "hash": "ee98998294f6cc5837387c666951d06709d1deca",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -846,7 +846,7 @@
    }
   },
   "boca/aniversario-2001-mujer-2": {
-   "hash": "3c3db9d79c9ac39d3d95fdd283961de29f0c7b5a",
+   "hash": "94ddd7635ec584231e7cf31ef6bfc140ff7e4694",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -866,7 +866,7 @@
    }
   },
   "boca/titular-25-26-version-jugador": {
-   "hash": "c6d2be7564a85aba5b11bd2be143ec40ce9d3047",
+   "hash": "f898ce31f77a5ba343b75b307bdc5bb023492c71",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -876,7 +876,7 @@
    }
   },
   "boca/alternativa-23-24-version-jugador": {
-   "hash": "cd42363caf5e0175bd4442e53725a9efde6d3d72",
+   "hash": "acbe833fdb8e1b118301c1e322b090dacbfc1b7e",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -886,7 +886,7 @@
    }
   },
   "boca/alternativa-25-26-version-jugador": {
-   "hash": "43e117d872d5b6f11121bf21daf24010f3fc20f0",
+   "hash": "b99abaadfc6aad3cbd2aae1bd0ca8078703666ff",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -896,7 +896,7 @@
    }
   },
   "boca/alternativa-23-24": {
-   "hash": "91e7508095fddf755744e1595b17d027622560d1",
+   "hash": "71b7d4078e6c4209d2b547246e57c08d988959e6",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -906,7 +906,7 @@
    }
   },
   "boca/titular-25-26-2": {
-   "hash": "54243e636de03f12a9e324a7834d0c5fbfafba93",
+   "hash": "3066080bac0e38396fd28b8713c3e2157b320dc0",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -916,7 +916,7 @@
    }
   },
   "boca/titular-25-26-modelo-kv2842": {
-   "hash": "6153c5a1565eafd61846a0c87a027577626f2cff",
+   "hash": "90ae4adbdb599fc22ca0f064b59460ece17c870c",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -936,7 +936,7 @@
    }
   },
   "boca/titular-26-27-crop-mujer": {
-   "hash": "903becaf78c91b9acc9c2584afefac6cb515e8fc",
+   "hash": "9baa2076d5c1613a63c964b43c8e5fc83f09982d",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -946,7 +946,7 @@
    }
   },
   "boca/tercera-25-26-version-jugador-manga-larga": {
-   "hash": "7c7c26383c6f792bdd426d0354f450e62b95a4ac",
+   "hash": "f46c6758981fa0f2f46af2eb01e126a70675927c",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -956,7 +956,7 @@
    }
   },
   "boca/titular-25-26-manga-larga": {
-   "hash": "2f4d41dbc7191c7e7e2836d58e1140a18bc1a728",
+   "hash": "bb356a2d212945d6b0f5fff312321e04298b5f55",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -976,7 +976,7 @@
    }
   },
   "boca/alternativa-23-24-version-jugador-manga-larga": {
-   "hash": "55e03cdaf94243aed9ec62dbbcb1a9d411aa7865",
+   "hash": "0b4104dfe24cb368f0e80537c7053efc9d301aec",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -986,7 +986,7 @@
    }
   },
   "boca/entrenamiento-23-24": {
-   "hash": "a865096432735b1fef9ce715f5bc16bb161e76e3",
+   "hash": "3949daece69318d857d4df642bfb104517d52f5f",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -996,7 +996,7 @@
    }
   },
   "boca/titular-25-26-version-jugador-manga-larga": {
-   "hash": "33f560df6d3ab38a4a001b4b8ae90b26913a7fa6",
+   "hash": "a24026d8f9586142c5ada72d7ddaf73040d110fd",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -1006,7 +1006,7 @@
    }
   },
   "boca/alternativa-2025": {
-   "hash": "f9fcd3c4d4c6030af712a3feb02892ae53acc4f9",
+   "hash": "039d48a061163143be2fb4fa6de037593687aa29",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -1016,7 +1016,7 @@
    }
   },
   "boca/alternativa-2025-otra-version": {
-   "hash": "a9ed376e01ae3fc12009fb8e4ecc498dfe9a1000",
+   "hash": "b5129ce73be5d42c2ba49b55b76c55e8efd3f0eb",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -1026,7 +1026,7 @@
    }
   },
   "boca/alternativa-2025-otra-version-2": {
-   "hash": "f01229655d87a376aab0f9441a73b12801c15172",
+   "hash": "dfc25b49609e62470b9a82d063b5f38c3f6d112e",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -1036,7 +1036,7 @@
    }
   },
   "boca/retro-1995-manga-larga": {
-   "hash": "55683b848fd626a1ee8ff8428b02424d106f92d5",
+   "hash": "e803c3665c7ec34d5860c000fb5cf75c2c77eea3",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -1046,7 +1046,7 @@
    }
   },
   "boca/retro-1995-manga-larga-otra-version": {
-   "hash": "6d3cf6ee1a1b0d21756d5f7886d481231e7cdd60",
+   "hash": "94b06b529560519614a059253633e28c1ff0147b",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -1056,7 +1056,7 @@
    }
   },
   "boca/retro-1993": {
-   "hash": "7530d66f69160f7bb25714a572c3394bb0fdf910",
+   "hash": "cfaf8b331358d80f9d9600cf85d1664501fb8d87",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -1066,7 +1066,7 @@
    }
   },
   "boca/retro-1995": {
-   "hash": "f3d1a78e717e1a5a6d052cea1839c8e4241ddcdd",
+   "hash": "4101cb25b7042be2e14210e8fa803de12ed6868a",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -1076,7 +1076,7 @@
    }
   },
   "boca/retro-1997": {
-   "hash": "c796d3bc9ecea3470518d402311adf65fc32d0ba",
+   "hash": "317ecc2ebe5c1cc6ed3237d285977e20db9cc7e8",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -1086,7 +1086,7 @@
    }
   },
   "boca/retro-1969": {
-   "hash": "3f84b7ce6baa402fd8661cca178b1c959fb5b184",
+   "hash": "ad3548e0736aa4ad669968647016db7089482d80",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -1441,7 +1441,7 @@
    }
   },
   "river/alternativa-25-26-ninos": {
-   "hash": "7aa47c43a25ac39c30a321da6f5a60bd7f96e735",
+   "hash": "fbf37e79c4785a836b08d7bf3b6b1a4cdcb32e54",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -1541,7 +1541,7 @@
    }
   },
   "river/arquero-25-26-ninos": {
-   "hash": "0091a20e27da877422ec62359700bdffeea52784",
+   "hash": "f90ee4bd0c8f108a0b6cdcf43fc54958e1602298",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -1581,7 +1581,7 @@
    }
   },
   "river/titular-26-27-crop-mujer": {
-   "hash": "ea0eb038c6b7267e70acc78e5ee605d8dd3e299b",
+   "hash": "edc0ac6452b51b6ecc3fbf9f1472c6dead1f0c8a",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -2016,7 +2016,7 @@
    }
   },
   "independiente/titular-2026": {
-   "hash": "443e1013e59d33ea6803515f8c592bd3a90f5eab",
+   "hash": "f1a3259a5bc12080738b0517ab2fd9aebdffabb8",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -3651,7 +3651,7 @@
    }
   },
   "velez/titular": {
-   "hash": "8d87703f222f880f8366db5a88d69aaf8d703b24",
+   "hash": "b5c0299da6ac985a28e4a86b97694b07356ac580",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -3681,7 +3681,7 @@
    }
   },
   "velez/alternativa-modelo-mc016030000": {
-   "hash": "727e4aecf9ffd9374f85b9c61f904eda290899e5",
+   "hash": "34e35f4e34716dbcd81c61969c667d9d12371617",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -3705,26 +3705,6 @@
    "lastmod": "2026-12-14",
    "visto": "2026-12-15"
   },
-  "rosario-central/arquero": {
-   "hash": "4f78c5ae4f3d85d9b2fc0032fc65d4363115ba5b",
-   "lastmod": "2026-12-15",
-   "visto": "2026-12-15",
-   "modelo": {
-    "ruta": "rosario-central/arquero",
-    "club": "rosario_central",
-    "nombre": "Arquero"
-   }
-  },
-  "rosario-central/alternativa-2026-version-jugador": {
-   "hash": "88fba64aad9ea3a1fd6af108d3758a92293a0660",
-   "lastmod": "2026-12-14",
-   "visto": "2026-12-15",
-   "modelo": {
-    "ruta": "rosario-central/alternativa-2026-version-jugador",
-    "club": "rosario_central",
-    "nombre": "Alternativa 2026"
-   }
-  },
   "rosario-central/alternativa-2026-ninos": {
    "hash": "2a25221bf18f664c40aa7258b16bd16647657306",
    "lastmod": "2026-12-14",
@@ -3745,9 +3725,29 @@
     "nombre": "Camiseta oficial 2026"
    }
   },
+  "rosario-central/arquero": {
+   "hash": "4f78c5ae4f3d85d9b2fc0032fc65d4363115ba5b",
+   "lastmod": "2026-12-15",
+   "visto": "2026-12-15",
+   "modelo": {
+    "ruta": "rosario-central/arquero",
+    "club": "rosario_central",
+    "nombre": "Arquero"
+   }
+  },
+  "rosario-central/alternativa-2026-version-jugador": {
+   "hash": "fda0d3f5bd62f309d30880a29c97638e77482aa5",
+   "lastmod": "2026-12-15",
+   "visto": "2026-12-15",
+   "modelo": {
+    "ruta": "rosario-central/alternativa-2026-version-jugador",
+    "club": "rosario_central",
+    "nombre": "Alternativa 2026"
+   }
+  },
   "rosario-central/camiseta-oficial-2026-mujer": {
-   "hash": "f8479c166abae9f365a9ca89d80181897cf00bdc",
-   "lastmod": "2026-12-14",
+   "hash": "d0df4dd1044da5dc3bcd1dd7409cba3f4eb0dc8f",
+   "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
     "ruta": "rosario-central/camiseta-oficial-2026-mujer",
@@ -3766,8 +3766,8 @@
    }
   },
   "rosario-central/tercera-version-jugador": {
-   "hash": "b9566ee2f1958dfb857e037718156e3adadfba02",
-   "lastmod": "2026-12-14",
+   "hash": "a28d701a638303fec8b5839eaf0ed4369f59fc38",
+   "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
     "ruta": "rosario-central/tercera-version-jugador",
@@ -4451,8 +4451,8 @@
    }
   },
   "inter-miami/tercera-messi-ninos": {
-   "hash": "7d058f708639abc01b09e56b2fb10ff2b893d4a6",
-   "lastmod": "2026-12-14",
+   "hash": "a50f95e0b38026437830ac996d0c7f7a0269ad2d",
+   "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
     "ruta": "inter-miami/tercera-messi-ninos",
@@ -5991,7 +5991,7 @@
    }
   },
   "banfield/titular": {
-   "hash": "a37e9f7916ba420619a7b57a0d56e56307ecf0f0",
+   "hash": "f4597e7a5824da0a83b9814f2682ed894564bbf2",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -6521,7 +6521,7 @@
    }
   },
   "manchester-united/alternativa": {
-   "hash": "e4389ffe7c817c02bde50f951fc95dc834a8cf93",
+   "hash": "6b6bdaeaaad40ea91920e00003e85021bbcd26da",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -6931,7 +6931,7 @@
    }
   },
   "milan/alternativa": {
-   "hash": "fd6c4c73d097c2c46bda5ff23baeb120f925d3e8",
+   "hash": "95c02844c8509b2bd50b753557624e53aa39dd83",
    "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
@@ -7211,8 +7211,8 @@
    }
   },
   "alemania/titular-1994": {
-   "hash": "916aa0790c18dc60fa33464b83c8f196daaf8cc8",
-   "lastmod": "2026-12-14",
+   "hash": "e4bdb2828896b0f1522a193130db0604fd8407f4",
+   "lastmod": "2026-12-15",
    "visto": "2026-12-15",
    "modelo": {
     "ruta": "alemania/titular-1994",
@@ -14511,7 +14511,7 @@
  },
  "huellas_precio": {
   "independiente/ftbl": "d63e410883d29ca6",
-  "independiente/titular-2026": "64eb73da687fea7c",
+  "independiente/titular-2026": "2dd3784aeb45a4f5",
   "independiente/alternativa-2026-mujer": "ba09e38622504544",
   "independiente/retro-king-retro-26-27": "47e1fc87dabdd2a2",
   "independiente/sin-mangas": "b279486e1b4c7b5a",
@@ -14557,7 +14557,7 @@
   "dortmund/camiseta-oficial": "8cd7e848f3a25a0a",
   "milan/camiseta-oficial-manga-larga": "7bd091719399a94d",
   "milan/alternativa-25-26": "201f11ff75839efa",
-  "milan/alternativa": "65639b2513749cd5",
+  "milan/alternativa": "df610a6fc852c664",
   "milan/titular": "da6ed29b5c651883",
   "milan/titular-24-25": "0bd4f0bee35c4a64",
   "milan/titular-26-27": "f6447d1c568093d3",
@@ -14578,7 +14578,7 @@
   "argentina/arquero-2026-ninos": "1afc1b7c4aeb0b32",
   "argentina/titular-2026-version-jugador": "f17a6ba7ef5ac691",
   "argentina/pre-partido-2026": "bae1d53d6bc53c6b",
-  "argentina/arquero-2026-titular": "ffed3480e9111de7",
+  "argentina/arquero-2026-titular": "c7522b095d004928",
   "argentina/arquero-2026": "cca1904c102a5be6",
   "argentina/alternativa-messi-10-2026-ninos": "3e6a97acac46ccc1",
   "argentina/originals-2026-ninos": "fdc753f66679fa9d",
@@ -14588,9 +14588,9 @@
   "independiente/alternativa-2026-ninos": "d47ba3a94e5e74d3",
   "independiente/titular-25-26-ninos": "887f3158993b8999",
   "independiente/arquero-25-26": "cfaa1aba4640edbe",
-  "boca/titular-26-27": "51a1758a8ae56c4d",
+  "boca/titular-26-27": "ca5e7a9f4ec27836",
   "boca/tercera-25-26-ninos": "f76ad063825390ac",
-  "boca/alternativa-originals-26-27": "8de62966f708b22f",
+  "boca/alternativa-originals-26-27": "7d29eb28e6551530",
   "boca/titular-26-27-version-jugador": "ecebeba14e8da145",
   "boca/tercera-2026-mujer": "9db867ad42a3f31a",
   "boca/tercera-25-26": "7a6f9ad2a30144e1",
@@ -14598,7 +14598,7 @@
   "boca/aniversario-2025-modelo-kh2160": "c914d57a204c2d8d",
   "boca/tercera-25-26-alternativa-2-blanca": "28f4d779a9e23635",
   "boca/alternativa-stadium-26-27": "969100b3dbc07194",
-  "boca/titular-26-27-azul-mujer": "c715131141d7d23e",
+  "boca/titular-26-27-azul-mujer": "3c4837dcb72d6cf2",
   "boca/tercera-25-26-version-jugador": "85070a3dc12086f9",
   "boca/alternativa-25-26-azul-ninos": "d4da1b5d20ca4ad2",
   "boca/arquero-25-26-ninos": "711b14d0df5a2a4a",
@@ -14650,7 +14650,7 @@
   "river/pre-partido-25-26": "3faba462ce71fe28",
   "river/tercera-26-27-mujer": "f85dc52826aeca35",
   "river/tiro-sin-mangas-26-27": "88b2f75cda91ad89",
-  "river/alternativa-25-26-ninos": "f7efdb69af0f1d9a",
+  "river/alternativa-25-26-ninos": "bcb49af89b8e4184",
   "river/alternativa-25-26-ninos-modelo-kv7687": "1ea58e2eff0eb549",
   "river/tercera-26-27-version-jugador": "59d06474e7a3a6ed",
   "river/alternativa-25-26-version-jugador": "50794462a11f50ab",
@@ -14708,12 +14708,12 @@
   "independiente/titular-2026-3": "c6f06df80fa13ffd",
   "boca/pre-partido-25-26-manga-larga": "24ae73be9679c867",
   "boca/titular-24-25": "1f49517ddfe7d1a5",
-  "boca/alternativa-25-26-azul-mujer": "678a925e28442e96",
+  "boca/alternativa-25-26-azul-mujer": "9b2b5a8fa2733712",
   "boca/pre-partido-26-27-2": "8693d0d5d845ca2b",
   "boca/arquero-originals-26-27": "7cfe2c05049ce7c3",
   "river/titular-26-27-version-jugador-manga-larga": "05abb3b129dbad8a",
   "river/arquero-originals-26-27": "4997d2e5d5eb96e0",
-  "river/arquero-25-26-ninos": "99f314a7bd1b43bb",
+  "river/arquero-25-26-ninos": "c7905b501f5b77ce",
   "racing/titular-2026-ninos": "1e71bb4185e93d99",
   "lanus/titular-2026": "61addd33dba2eb61",
   "banfield/alternativa-25-26": "f31d69991c885b8c",
@@ -14746,7 +14746,7 @@
   "river/alternativa-originals-26-27-version-jugador": "0a3e751ab7390178",
   "river/alternativa-26-27-version-jugador": "5c928b1db52583e0",
   "river/titular-25-26-ninos": "b22c8e906e8437e1",
-  "river/titular-26-27-crop-mujer": "2b71436000f2d6c4",
+  "river/titular-26-27-crop-mujer": "e02c16db3c42961e",
   "river/titular-24-25-ninos": "995a72312737176f",
   "river/entrenamiento-tiro-26-27-ninos": "2cbdb2989b1edcba",
   "river/alternativa-24-25-mujer": "f396db5b7cd502d9",
@@ -14776,11 +14776,11 @@
   "real-madrid/originals-2026": "503dda86ecac255a",
   "real-madrid/eqt": "6a6ea17df756f1b9",
   "real-madrid/camiseta-oficial-2026": "377c50ac2437df47",
-  "manchester-united/alternativa": "8d3c3018ddd967b1",
+  "manchester-united/alternativa": "26b332810981c309",
   "manchester-united/camiseta-oficial-2": "e2052a52a1eaa474",
   "liverpool/retro-eqt-2026": "d4e29d3362932d8d",
   "liverpool/camiseta-oficial-95-96": "bd68fe39c7aebe0f",
-  "alemania/titular-1994": "9cb5785ffcda1f38",
+  "alemania/titular-1994": "8d65084ed29d2f00",
   "uruguay/camiseta-oficial": "ab2abccd5eff4cef",
   "boca/entrenamiento-tiro-2025": "15fcacaa0b5f2e13",
   "river/retro-originals": "4da3a1d65bac5d2f",
@@ -15329,11 +15329,11 @@
   "racing/alternativa": "030ff4a79b37030e",
   "racing/camiseta-oficial-2026": "2a543692c32c0827",
   "san-lorenzo/alternativa": "317b4e407fc6fbba",
-  "rosario-central/arquero": "715c81f8e367c678",
-  "rosario-central/alternativa-2026-version-jugador": "66615cdcb49a6d3d",
   "rosario-central/alternativa-2026-ninos": "c82c03d78df0a2fb",
   "rosario-central/camiseta-oficial-2026-ninos": "c82c03d78df0a2fb",
-  "rosario-central/camiseta-oficial-2026-mujer": "541b7631653bf27d",
+  "rosario-central/arquero": "715c81f8e367c678",
+  "rosario-central/alternativa-2026-version-jugador": "3402df3e320c0219",
+  "rosario-central/camiseta-oficial-2026-mujer": "7f10981d6baafae8",
   "newells/alternativa-2026": "24a0259dcfa71cfa",
   "newells/camiseta-oficial-2026": "24a0259dcfa71cfa",
   "alemania/alternativa-crop": "fb31fbb300ad9247",
@@ -15366,12 +15366,12 @@
   "san-lorenzo/alternativa-ninos-modelo-21202l001140108": "6733b7480ec54a3d",
   "san-lorenzo/titular-roja": "e7aee16bbaa6d9b0",
   "velez/tercera": "e38a72630d7387f0",
-  "velez/titular": "c3632f2b6ce40f27",
+  "velez/titular": "cfa573cc0d782e81",
   "velez/titular-modelo-mc016029000": "44ce3749e4c4b07a",
   "velez/alternativa": "fb69e8c448311fed",
-  "velez/alternativa-modelo-mc016030000": "30ec043c65b95a2a",
+  "velez/alternativa-modelo-mc016030000": "63a29dbb7ea5d75c",
   "rosario-central/alternativa-version-jugador": "32d8de57f2746ed8",
-  "rosario-central/tercera-version-jugador": "bba743ab2e9c26ff",
+  "rosario-central/tercera-version-jugador": "593a327590bcebc1",
   "rosario-central/tercera": "7da0b4a0dce26134",
   "rosario-central/titular-ninos": "b63ee141ad4a0c8a",
   "rosario-central/alternativa": "c4f4d07dc730cffd",
@@ -15405,9 +15405,9 @@
   "atletico-tucuman/titular": "3e3f7b7e165376f3",
   "atletico-tucuman/tercera-2025-celeste": "44f5c03e061b494b",
   "banfield/alternativa": "9a80e0e2cef20dd0",
-  "banfield/titular": "e8c34f4ca4ce3883",
+  "banfield/titular": "4a129898e0773108",
   "real-madrid/titular-version-jugador": "3317e11d95fffbcf",
-  "inter-miami/tercera-messi-ninos": "33ac379376eab04b",
+  "inter-miami/tercera-messi-ninos": "61fac6c3f0fa7f67",
   "inter-miami/tercera-messi": "ea234918e1f7d51b",
   "manchester-united/tercera-26-27-version-jugador": "2f8525572470f393",
   "manchester-united/alternativa-26-27-version-jugador": "2f8525572470f393",
