@@ -19,12 +19,12 @@
 
 - [Camisetas de Boca](https://elvestuario.app/boca/): 73 modelos, desde $39.990
 - [Camisetas de River](https://elvestuario.app/river/): 83 modelos, desde $55.999
-- [Camisetas de Independiente](https://elvestuario.app/independiente/): 64 modelos, desde $32.999
+- [Camisetas de Independiente](https://elvestuario.app/independiente/): 65 modelos, desde $32.999
 - [Camisetas de Racing](https://elvestuario.app/racing/): 28 modelos, desde $69.999
 - [Camisetas de San Lorenzo](https://elvestuario.app/san-lorenzo/): 46 modelos, desde $34.999
 - [Camisetas de Estudiantes](https://elvestuario.app/estudiantes/): 14 modelos, desde $55.999
 - [Camisetas de Vélez](https://elvestuario.app/velez/): 15 modelos, desde $79.199
-- [Camisetas de Rosario Central](https://elvestuario.app/rosario-central/): 13 modelos, desde $78.999
+- [Camisetas de Rosario Central](https://elvestuario.app/rosario-central/): 11 modelos, desde $78.999
 - [Camisetas de Newell's](https://elvestuario.app/newells/): 2 modelos, desde $74.999
 - [Camisetas de Talleres](https://elvestuario.app/talleres/): 42 modelos, desde $27.999
 - [Camisetas de Lanús](https://elvestuario.app/lanus/): 22 modelos, desde $19.990
