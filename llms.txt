@@ -17,20 +17,20 @@
 
 ## Clubes argentinos
 
-- [Camisetas de Boca](https://elvestuario.app/boca/): 71 modelos, desde $39.990
+- [Camisetas de Boca](https://elvestuario.app/boca/): 70 modelos, desde $39.990
 - [Camisetas de River](https://elvestuario.app/river/): 87 modelos, desde $55.999
-- [Camisetas de Independiente](https://elvestuario.app/independiente/): 67 modelos, desde $32.999
+- [Camisetas de Independiente](https://elvestuario.app/independiente/): 66 modelos, desde $32.999
 - [Camisetas de Racing](https://elvestuario.app/racing/): 30 modelos, desde $59.990
-- [Camisetas de San Lorenzo](https://elvestuario.app/san-lorenzo/): 47 modelos, desde $39.900
+- [Camisetas de San Lorenzo](https://elvestuario.app/san-lorenzo/): 46 modelos, desde $39.900
 - [Camisetas de Estudiantes](https://elvestuario.app/estudiantes/): 23 modelos, desde $55.999
 - [Camisetas de Vélez](https://elvestuario.app/velez/): 15 modelos, desde $79.199
-- [Camisetas de Rosario Central](https://elvestuario.app/rosario-central/): 17 modelos, desde $45.000
+- [Camisetas de Rosario Central](https://elvestuario.app/rosario-central/): 16 modelos, desde $45.000
 - [Camisetas de Newell's](https://elvestuario.app/newells/): 2 modelos, desde $74.999
 - [Camisetas de Talleres](https://elvestuario.app/talleres/): 41 modelos, desde $35.000
 - [Camisetas de Lanús](https://elvestuario.app/lanus/): 23 modelos, desde $19.990
 - [Camisetas de Argentinos](https://elvestuario.app/argentinos/): 23 modelos, desde $44.999
 - [Camisetas de Huracán](https://elvestuario.app/huracan/): 51 modelos, desde $34.990
-- [Camisetas de Tigre](https://elvestuario.app/tigre/): 32 modelos, desde $34.990
+- [Camisetas de Tigre](https://elvestuario.app/tigre/): 31 modelos, desde $34.990
 - [Camisetas de Platense](https://elvestuario.app/platense/): 20 modelos, desde $54.990
 - [Camisetas de Aldosivi](https://elvestuario.app/aldosivi/): 6 modelos, desde $79.999
 - [Camisetas de Banfield](https://elvestuario.app/banfield/): 6 modelos, desde $64.680
@@ -90,7 +90,7 @@
 
 ## Selecciones
 
-- [Camisetas de Argentina](https://elvestuario.app/argentina/): 40 modelos, desde $58.999
+- [Camisetas de Argentina](https://elvestuario.app/argentina/): 36 modelos, desde $58.999
 - [Camisetas de Brasil](https://elvestuario.app/brasil/): 4 modelos, desde $97.499
 - [Camisetas de Alemania](https://elvestuario.app/alemania/): 9 modelos, desde $49.999
 - [Camisetas de España](https://elvestuario.app/espana/): 7 modelos, desde $76.999
