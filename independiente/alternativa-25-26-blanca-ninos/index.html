@@ -196,5 +196,36 @@ h.addEventListener("keydown",function(e){if(e.key==="ArrowLeft"||e.key==="ArrowR
 
 </main>
 <footer><div class="wrap"><p class="tienda"><b>¿Tenés una tienda de camisetas?</b> Sumala a El Vestuario: <a href="mailto:hola@elvestuario.app?subject=Quiero%20sumar%20mi%20tienda">hola@elvestuario.app</a></p>El Vestuario compara precios de camisetas oficiales en tiendas de Argentina. Los precios son de lista de cada tienda; confirmá precio y talle antes de comprar.<br><a href="/juego/?utm_source=paginas&amp;utm_medium=pie">Juego del día</a> · <a href="https://www.instagram.com/elvestuario.app/">Instagram</a> · <a href="/privacidad/">Privacidad</a></div></footer>
-</body>
+<script>(function () {
+var S = 'a[href^="https://ad.soicos.com/"]', hay = false, espera = 0;
+if (!window.MutationObserver) return;
+var p = document.createElement("a");
+p.href = "https://ad.soicos.com/";
+p.rel = "nofollow"; p.tabIndex = -1; p.setAttribute("aria-hidden", "true");
+p.style.cssText = "display:block;position:absolute;left:-9999px;top:0;width:1px;height:1px";
+function cambiar() {
+document.querySelectorAll(S).forEach(function (a) {
+if (a === p) return;
+try {
+var d = new URL(a.href).searchParams.get("dl");
+if (d && d.indexOf("https://ar.puma.com/") === 0) a.href = d;
+} catch (e) {}
+});
+}
+function mirar() {
+if (!hay && getComputedStyle(p).display === "none") hay = true;
+if (hay) cambiar();
+}
+function empezar() {
+if (!document.querySelector(S)) return;
+document.body.appendChild(p);
+mirar();
+[300, 1000, 2500, 5000].forEach(function (t) { setTimeout(mirar, t); });
+}
+empezar();
+new MutationObserver(function () {
+if (espera) return;
+espera = setTimeout(function () { espera = 0; if (p.isConnected) mirar(); else empezar(); }, 50);
+}).observe(document.body, { childList: true, subtree: true });
+})();</script></body>
 </html>
