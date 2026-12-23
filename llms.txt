@@ -24,7 +24,7 @@
 - [Camisetas de San Lorenzo](https://elvestuario.app/san-lorenzo/): 54 modelos, desde $39.900
 - [Camisetas de Estudiantes](https://elvestuario.app/estudiantes/): 33 modelos, desde $55.999
 - [Camisetas de Vélez](https://elvestuario.app/velez/): 18 modelos, desde $79.199
-- [Camisetas de Rosario Central](https://elvestuario.app/rosario-central/): 17 modelos, desde $45.000
+- [Camisetas de Rosario Central](https://elvestuario.app/rosario-central/): 16 modelos, desde $45.000
 - [Camisetas de Newell's](https://elvestuario.app/newells/): 2 modelos, desde $74.999
 - [Camisetas de Talleres](https://elvestuario.app/talleres/): 47 modelos, desde $49.949
 - [Camisetas de Lanús](https://elvestuario.app/lanus/): 23 modelos, desde $19.990
@@ -99,7 +99,7 @@
 - [Camisetas de Países Bajos](https://elvestuario.app/paises-bajos/): 7 modelos, desde $110.499
 - [Camisetas de Uruguay](https://elvestuario.app/uruguay/): 6 modelos, desde $98.999
 - [Camisetas de Colombia](https://elvestuario.app/colombia/): 1 modelo, desde $153.999
-- [Camisetas de México](https://elvestuario.app/mexico/): 2 modelos, desde $98.999
+- [Camisetas de México](https://elvestuario.app/mexico/): 2 modelos, desde $153.999
 
 ## Clubes del exterior
 
