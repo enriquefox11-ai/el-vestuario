@@ -5,7 +5,7 @@
 <title>Camisetas réplica y retro: compará precios en tiendas de Argentina | El Vestuario</title>
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://elvestuario.app/replicas/">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://elvestuario.app/#sitio","name":"El Vestuario","alternateName":["elvestuario","elvestuario.app","El Vestuario camisetas"],"url":"https://elvestuario.app/","inLanguage":"es-AR","publisher":{"@id":"https://elvestuario.app/#marca"}},{"@type":"Organization","@id":"https://elvestuario.app/#marca","name":"El Vestuario","url":"https://elvestuario.app/","logo":"https://elvestuario.app/logo.png","email":"hola@elvestuario.app","sameAs":["https://www.instagram.com/elvestuario.app/","https://whatsapp.com/channel/0029Vb91TllDDmFQ8IRq463U"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://elvestuario.app/#sitio","name":"El Vestuario","alternateName":["elvestuario","elvestuario.app","El Vestuario camisetas"],"url":"https://elvestuario.app/","inLanguage":"es-AR","publisher":{"@id":"https://elvestuario.app/#marca"}},{"@type":"Organization","@id":"https://elvestuario.app/#marca","name":"El Vestuario","url":"https://elvestuario.app/","logo":"https://elvestuario.app/logo.png","email":"hola@elvestuario.app","sameAs":["https://www.instagram.com/elvestuario.app/"]}]}</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Réplicas y camisetas retro de clubes y selecciones, comparadas en tiendas de Argentina: precio, talle y versión.">
 <meta property="og:type" content="website">
@@ -496,9 +496,6 @@ dialog.alerta::backdrop { background: rgba(5,7,10,.72); }
   box-shadow: 0 14px 40px rgba(0,0,0,.6); padding: 14px 0 0;
 }
 .vuelta[hidden] { display: none; }
-.canal-wpp { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; color: var(--accent); font-weight: 600; font-size: 15px; text-decoration: none; }
-.canal-wpp:hover span { text-decoration: underline; text-underline-offset: 3px; }
-.canal-wpp svg { flex: none; }
 .vuelta .eyebrow { margin: 0 44px 2px 18px; }
 .vuelta h3 { margin: 0 44px 10px 18px; font-size: 17px; line-height: 1.2; }
 .vuelta .cerrar { position: absolute; top: 8px; right: 8px; background: none; border: 0; color: var(--muted); font-size: 18px; cursor: pointer; padding: 6px 8px; }
@@ -1201,8 +1198,6 @@ window.VITRINA = {"fecha":"2026-12-24","tiendas":{"efp":"camisetasEFP","jc":"JC 
     return `${club}: ${v.it.nombre}`;
   }
 
-  const CANAL_WPP = "https://whatsapp.com/channel/0029Vb91TllDDmFQ8IRq463U";
-  const ICONO_WPP = `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.5c.3-.6.8-.6 1-.2l.7 1.6c.1.3 0 .6-.2.8l-.5.5c.5 1.1 1.4 2 2.5 2.5l.5-.5c.2-.2.5-.3.8-.2l1.6.7c.4.2.4.7-.2 1-1 .6-2.4.4-4-.9-1.6-1.3-2.7-3-2.2-4.3Z" fill="currentColor"/></svg>`;
   function pintarDestacada(v) {
     const sec = $("destacada");
     if (!v) { sec.innerHTML = ""; return; }
@@ -1224,7 +1219,6 @@ window.VITRINA = {"fecha":"2026-12-24","tiendas":{"efp":"camisetasEFP","jc":"JC 
         </div>
         <details class="tiendas d-tiendas" id="d-tiendas" data-camiseta="${esc(v.it.nombre)}"><summary>${v.ofs.length === 1 ? `Ver precio y talles en ${esc(tienda(v.ofs[0].tienda))}` : `Comparar precios en ${v.ofs.length} tiendas`}</summary>
           <ul class="lista">${filasTiendas(v, "banner")}</ul>${formAvisame(v.it, "comparacion")}</details>
-        ${!REPLICAS && !COLECCION ? `<a class="canal-wpp" href="${CANAL_WPP}" target="_blank" rel="noopener" data-canal="banner">${ICONO_WPP}<span>Recibí las bajas de cada día en nuestro canal de WhatsApp</span></a>` : ""}
       </div>
       <div class="d-foto d-abre" style="--club:${k.fondo || "#2A3139"}">
         <div class="disco">${foto(v.it, true)}</div>
@@ -1757,14 +1751,10 @@ window.VITRINA = {"fecha":"2026-12-24","tiendas":{"efp":"camisetasEFP","jc":"JC 
     <p>${COLECCION ? "Camisetas de colección: originales de época, usadas o de utilería. Son piezas únicas y el estado lo informa cada tienda. Solo mostramos las que siguen a la venta." : REPLICAS ? "Estas camisetas son réplicas: no son productos oficiales de los clubes. Solo mostramos las que tienen stock." : "Solo mostramos camisetas originales con stock."} Precios de lista de cada tienda, sin envío. Las promos bancarias y las cuotas se muestran aparte, por tienda.</p>
     ${COLECCION || REPLICAS ? "" : `<p>El Vestuario no vende camisetas: te lleva a la tienda. Con algunas tiendas tenemos un acuerdo de afiliados y podemos cobrar una comisión si comprás desde nuestro link. Eso no cambia el precio que pagás ni el orden: la más barata va siempre primero.</p>`}
     <p>Si seguís una camiseta o una búsqueda, usamos tu mail solo para avisarte de eso. No lo compartimos con nadie y te das de baja con un clic desde cualquier aviso.</p>
-    <p><a href="/juego/?utm_source=home&amp;utm_medium=pie" style="color:inherit">Juego del día</a> · <a href="${CANAL_WPP}" target="_blank" rel="noopener" style="color:inherit" data-canal="pie">Canal de WhatsApp</a> · <a href="https://www.instagram.com/elvestuario.app/" target="_blank" rel="noopener" style="color:inherit">Instagram</a> · <a href="/privacidad/" style="color:inherit">Privacidad</a></p>${window.META_PIXEL ? `
+    <p><a href="/juego/?utm_source=home&amp;utm_medium=pie" style="color:inherit">Juego del día</a> · <a href="https://www.instagram.com/elvestuario.app/" target="_blank" rel="noopener" style="color:inherit">Instagram</a> · <a href="/privacidad/" style="color:inherit">Privacidad</a></p>${window.META_PIXEL ? `
     <p>Medimos las visitas de forma anónima para mejorar la página y saber qué anuncios funcionan (PostHog y Meta).</p>` : ""}`;
 
   $("pie-tienda").addEventListener("click", () => ph("contacto_tienda"));
-  document.addEventListener("click", (e) => {
-    const c = e.target.closest("a[data-canal]");
-    if (c) ph("abrir_canal_wpp", { origen: c.dataset.canal, seccion: MODO });
-  });
 
   pintarControles();
   pintar();
