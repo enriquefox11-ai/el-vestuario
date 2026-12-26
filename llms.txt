@@ -18,9 +18,9 @@
 ## Clubes argentinos
 
 - [Camisetas de Boca](https://elvestuario.app/boca/): 68 modelos, desde $39.990
-- [Camisetas de River](https://elvestuario.app/river/): 86 modelos, desde $55.999
+- [Camisetas de River](https://elvestuario.app/river/): 80 modelos, desde $55.999
 - [Camisetas de Independiente](https://elvestuario.app/independiente/): 70 modelos, desde $32.999
-- [Camisetas de Racing](https://elvestuario.app/racing/): 32 modelos, desde $69.999
+- [Camisetas de Racing](https://elvestuario.app/racing/): 31 modelos, desde $69.999
 - [Camisetas de San Lorenzo](https://elvestuario.app/san-lorenzo/): 54 modelos, desde $39.900
 - [Camisetas de Estudiantes](https://elvestuario.app/estudiantes/): 32 modelos, desde $86.990
 - [Camisetas de Vélez](https://elvestuario.app/velez/): 18 modelos, desde $79.199
@@ -34,8 +34,8 @@
 - [Camisetas de Platense](https://elvestuario.app/platense/): 22 modelos, desde $54.990
 - [Camisetas de Aldosivi](https://elvestuario.app/aldosivi/): 8 modelos, desde $79.999
 - [Camisetas de Banfield](https://elvestuario.app/banfield/): 7 modelos, desde $64.680
-- [Camisetas de Atlético Tucumán](https://elvestuario.app/atletico-tucuman/): 21 modelos, desde $44.000
-- [Camisetas de San Martín (T)](https://elvestuario.app/san-martin-tucuman/): 9 modelos, desde $77.699
+- [Camisetas de Atlético Tucumán](https://elvestuario.app/atletico-tucuman/): 20 modelos, desde $44.000
+- [Camisetas de San Martín (T)](https://elvestuario.app/san-martin-tucuman/): 10 modelos, desde $77.699
 - [Camisetas de Barracas Central](https://elvestuario.app/barracas/): 16 modelos, desde $25.000
 - [Camisetas de Belgrano](https://elvestuario.app/belgrano/): 10 modelos, desde $69.899
 - [Camisetas de Defensa y Justicia](https://elvestuario.app/defensa/): 4 modelos, desde $99.990
@@ -93,11 +93,11 @@
 - [Camisetas de Brasil](https://elvestuario.app/brasil/): 4 modelos, desde $97.499
 - [Camisetas de Alemania](https://elvestuario.app/alemania/): 9 modelos, desde $49.999
 - [Camisetas de España](https://elvestuario.app/espana/): 7 modelos, desde $76.999
-- [Camisetas de Italia](https://elvestuario.app/italia/): 6 modelos, desde $74.799
+- [Camisetas de Italia](https://elvestuario.app/italia/): 5 modelos, desde $104.999
 - [Camisetas de Portugal](https://elvestuario.app/portugal/): 4 modelos, desde $119.999
-- [Camisetas de Inglaterra](https://elvestuario.app/inglaterra/): 3 modelos, desde $129.999
+- [Camisetas de Inglaterra](https://elvestuario.app/inglaterra/): 4 modelos, desde $127.499
 - [Camisetas de Países Bajos](https://elvestuario.app/paises-bajos/): 7 modelos, desde $110.499
-- [Camisetas de Uruguay](https://elvestuario.app/uruguay/): 6 modelos, desde $98.999
+- [Camisetas de Uruguay](https://elvestuario.app/uruguay/): 5 modelos, desde $98.999
 - [Camisetas de Colombia](https://elvestuario.app/colombia/): 1 modelo, desde $153.999
 - [Camisetas de México](https://elvestuario.app/mexico/): 2 modelos, desde $153.999
 
