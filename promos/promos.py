@@ -51,7 +51,7 @@ MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto
 BANCOS = [
     ("galicia", "Galicia"), ("bbva", "BBVA"), ("santander", "Santander"), ("icbc", "ICBC"), ("macro", "Macro"),
     ("ciudad", "Banco Ciudad"), ("provincia", "Banco Provincia"), ("bapro", "Banco Provincia"), ("bco-prov", "Banco Provincia"),
-    ("bancoprov", "Banco Provincia"), ("nacion", "Banco Nación"), ("patagonia", "Patagonia"), ("supervielle", "Supervielle"),
+    ("bancoprov", "Banco Provincia"), ("nacion", "Banco Nación"), ("bna", "Banco Nación"), ("patagonia", "Patagonia"), ("supervielle", "Supervielle"),
     ("comafi", "Comafi"), ("credicoop", "Credicoop"), ("hipotecario", "Hipotecario"), ("columbia", "Columbia"),
     ("corrientes", "Banco de Corrientes"), ("bonita", "Bonita"), ("naranja", "Naranja X"), ("mercado", "Mercado Pago"),
     ("-mp", "Mercado Pago"), ("modo", "MODO"), ("go-cuotas", "Go Cuotas"), ("gocuotas", "Go Cuotas"),
@@ -127,6 +127,15 @@ def vigencia(texto):
             pass
         if hasta < desde:
             return None, None, False
+    # Otro error de tipeo en el año: "18/12/2026 hasta el 24/12/2027" era la promo de Navidad (18 al 24/12/2026).
+    # Ninguna promo dura más de un año: si pasa y el día y mes cierran en el año de inicio, vale ese año.
+    if (hasta - desde).days > 365:
+        try:
+            corta = hasta.replace(year=desde.year)
+        except ValueError:
+            corta = desde
+        if corta > desde:
+            hasta = corta
     return desde, hasta, True
 
 
