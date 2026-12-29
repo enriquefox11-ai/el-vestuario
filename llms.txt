@@ -19,7 +19,7 @@
 
 - [Camisetas de Boca](https://elvestuario.app/boca/): 70 modelos, desde $39.990
 - [Camisetas de River](https://elvestuario.app/river/): 85 modelos, desde $55.999
-- [Camisetas de Independiente](https://elvestuario.app/independiente/): 70 modelos, desde $32.999
+- [Camisetas de Independiente](https://elvestuario.app/independiente/): 69 modelos, desde $32.999
 - [Camisetas de Racing](https://elvestuario.app/racing/): 32 modelos, desde $69.999
 - [Camisetas de San Lorenzo](https://elvestuario.app/san-lorenzo/): 52 modelos, desde $39.900
 - [Camisetas de Estudiantes](https://elvestuario.app/estudiantes/): 32 modelos, desde $86.990
