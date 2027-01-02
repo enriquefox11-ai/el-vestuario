@@ -24,7 +24,7 @@
 - [Camisetas de San Lorenzo](https://elvestuario.app/san-lorenzo/): 37 modelos, desde $39.900
 - [Camisetas de Estudiantes](https://elvestuario.app/estudiantes/): 32 modelos, desde $86.990
 - [Camisetas de Vélez](https://elvestuario.app/velez/): 17 modelos, desde $79.199
-- [Camisetas de Rosario Central](https://elvestuario.app/rosario-central/): 14 modelos, desde $55.000
+- [Camisetas de Rosario Central](https://elvestuario.app/rosario-central/): 13 modelos, desde $55.000
 - [Camisetas de Newell's](https://elvestuario.app/newells/): 2 modelos, desde $74.999
 - [Camisetas de Talleres](https://elvestuario.app/talleres/): 40 modelos, desde $49.949
 - [Camisetas de Lanús](https://elvestuario.app/lanus/): 22 modelos, desde $19.990
@@ -83,7 +83,7 @@
 - [Camisetas de San Miguel](https://elvestuario.app/san-miguel/): 2 modelos, desde $34.990
 - [Camisetas de San Telmo](https://elvestuario.app/san-telmo/): 3 modelos, desde $79.990
 - [Camisetas de Sportivo Italiano](https://elvestuario.app/sportivo-italiano/): 11 modelos, desde $45.990
-- [Camisetas de Temperley](https://elvestuario.app/temperley/): 2 modelos, desde $45.000
+- [Camisetas de Temperley](https://elvestuario.app/temperley/): 1 modelo, desde $97.990
 - [Camisetas de Tristán Suárez](https://elvestuario.app/tristan-suarez/): 1 modelo, desde $99.990
 
 ## Selecciones
