@@ -1,0 +1,368 @@
+{
+ "generado": "2027-01-02T13:33-03:00",
+ "tiendas": {
+  "dexter": {
+   "promos": [
+    {
+     "tipo": "cuotas",
+     "banco": "Visa, Mastercard, Amex y Cabal",
+     "cuotas": 3,
+     "dias": [],
+     "desde": "2026-05-01",
+     "minimo": "desde $49.999",
+     "medio": "Tarjeta Visa o MasterCard, Amex y CABAL – Bancarizadas",
+     "fuente": "auto"
+    }
+   ]
+  },
+  "stockcenter": {
+   "promos": [
+    {
+     "tipo": "cuotas",
+     "banco": "Visa, Mastercard, Amex y Cabal",
+     "cuotas": 3,
+     "dias": [],
+     "desde": "2026-05-01",
+     "minimo": "desde $49.999",
+     "medio": "Tarjeta Visa o MasterCard, Amex y CABAL – Bancarizadas",
+     "fuente": "auto"
+    }
+   ]
+  },
+  "moov": {
+   "promos": [
+    {
+     "tipo": "cuotas",
+     "banco": "Visa, Mastercard, Amex y Cabal",
+     "cuotas": 3,
+     "dias": [],
+     "desde": "2026-05-01",
+     "minimo": "desde $49.999",
+     "medio": "Tarjeta Visa o MasterCard, Amex y CABAL – Bancarizadas",
+     "fuente": "auto"
+    }
+   ]
+  },
+  "kappastore": {
+   "promos": [
+    {
+     "tipo": "cuotas",
+     "banco": "Mercado Pago",
+     "cuotas": 9,
+     "dias": [],
+     "minimo": "desde $249.000",
+     "texto": "9 cuotas sin interés desde $249.000 O 6 cuotas sin interés, sin monto minimo",
+     "fuente": "auto"
+    }
+   ]
+  },
+  "onsports": {
+   "promos": [
+    {
+     "tipo": "transferencia",
+     "banco": "Transferencia",
+     "pct": 10,
+     "dias": [],
+     "fuente": "auto-cuotas"
+    },
+    {
+     "tipo": "cuotas",
+     "banco": "American Express",
+     "cuotas": 6,
+     "dias": [],
+     "texto": "según el monto de la compra",
+     "fuente": "auto-cuotas"
+    },
+    {
+     "tipo": "cuotas",
+     "banco": "Visa y Mastercard",
+     "cuotas": 6,
+     "dias": [],
+     "texto": "según el monto de la compra",
+     "fuente": "auto-cuotas"
+    },
+    {
+     "tipo": "cuotas",
+     "banco": "Naranja X",
+     "cuotas": 5,
+     "dias": [],
+     "texto": "según el monto de la compra",
+     "fuente": "auto-cuotas"
+    },
+    {
+     "tipo": "cuotas",
+     "banco": "Cabal",
+     "cuotas": 3,
+     "dias": [],
+     "texto": "según el monto de la compra",
+     "fuente": "auto-cuotas"
+    }
+   ]
+  },
+  "sporting": {
+   "promos": [
+    {
+     "tipo": "cuotas",
+     "banco": "American Express",
+     "cuotas": 12,
+     "dias": [],
+     "texto": "según el monto de la compra",
+     "fuente": "auto-cuotas"
+    },
+    {
+     "tipo": "cuotas",
+     "banco": "Visa y Mastercard",
+     "cuotas": 12,
+     "dias": [],
+     "texto": "según el monto de la compra",
+     "fuente": "auto-cuotas"
+    },
+    {
+     "tipo": "cuotas",
+     "banco": "Cabal",
+     "cuotas": 3,
+     "dias": [],
+     "texto": "según el monto de la compra",
+     "fuente": "auto-cuotas"
+    }
+   ]
+  },
+  "showsport": {
+   "promos": [
+    {
+     "tipo": "descuento",
+     "banco": "Bonita",
+     "pct": 30,
+     "cuotas": 6,
+     "dias": [
+      4
+     ],
+     "tope": "tope $50.000",
+     "medio": "Tarjeta Visa Bonita",
+     "texto": "reintegro",
+     "fuente": "manual"
+    },
+    {
+     "tipo": "descuento",
+     "banco": "Banco de Corrientes",
+     "pct": 30,
+     "cuotas": 3,
+     "dias": [
+      1
+     ],
+     "tope": "tope $20.000",
+     "medio": "Visa, pagando con MasBanco o MODO",
+     "texto": "reintegro",
+     "fuente": "manual"
+    },
+    {
+     "tipo": "descuento",
+     "banco": "Go Cuotas",
+     "pct": 20,
+     "cuotas": 6,
+     "dias": [
+      4
+     ],
+     "tope": "tope $10.000",
+     "fuente": "manual"
+    },
+    {
+     "tipo": "descuento",
+     "banco": "MODO",
+     "pct": 20,
+     "dias": [
+      7
+     ],
+     "tope": "tope $20.000",
+     "minimo": "desde $80.000",
+     "texto": "según el banco que elijas en MODO",
+     "fuente": "manual"
+    },
+    {
+     "tipo": "transferencia",
+     "banco": "Transferencia",
+     "pct": 10,
+     "fuente": "manual"
+    },
+    {
+     "tipo": "cuotas",
+     "banco": "Naranja X",
+     "cuotas": 15,
+     "dias": [],
+     "texto": "según el monto de la compra",
+     "fuente": "auto-cuotas"
+    },
+    {
+     "tipo": "cuotas",
+     "banco": "American Express",
+     "cuotas": 6,
+     "dias": [],
+     "texto": "según el monto de la compra",
+     "fuente": "auto-cuotas"
+    },
+    {
+     "tipo": "cuotas",
+     "banco": "Visa y Mastercard",
+     "cuotas": 6,
+     "dias": [],
+     "texto": "según el monto de la compra",
+     "fuente": "auto-cuotas"
+    },
+    {
+     "tipo": "cuotas",
+     "banco": "Diners",
+     "cuotas": 6,
+     "dias": [],
+     "texto": "según el monto de la compra",
+     "fuente": "auto-cuotas"
+    }
+   ]
+  },
+  "atomik": {
+   "promos": [
+    {
+     "tipo": "cuotas",
+     "banco": "Visa y Mastercard",
+     "cuotas": 6,
+     "dias": [],
+     "texto": "según el monto de la compra",
+     "fuente": "auto-cuotas"
+    },
+    {
+     "tipo": "cuotas",
+     "banco": "Naranja X",
+     "cuotas": 3,
+     "dias": [],
+     "texto": "según el monto de la compra",
+     "fuente": "auto-cuotas"
+    },
+    {
+     "tipo": "cuotas",
+     "banco": "American Express",
+     "cuotas": 3,
+     "dias": [],
+     "texto": "según el monto de la compra",
+     "fuente": "auto-cuotas"
+    }
+   ]
+  },
+  "bocashop": {
+   "promos": [
+    {
+     "tipo": "cuotas",
+     "banco": "BBVA",
+     "cuotas": 6,
+     "medio": "Tarjetas de crédito Visa y Mastercard BBVA",
+     "fuente": "manual"
+    }
+   ]
+  },
+  "tiendariver": {
+   "promos": [
+    {
+     "tipo": "cuotas",
+     "banco": "BBVA",
+     "cuotas": 6,
+     "medio": "Tarjetas de crédito BBVA",
+     "fuente": "manual"
+    }
+   ]
+  },
+  "independientestore": {
+   "promos": [
+    {
+     "tipo": "socios",
+     "banco": "Abonados",
+     "pct": 25,
+     "dias": [
+      1,
+      5
+     ],
+     "texto": "registrándote en la tienda, una vez por mes",
+     "fuente": "manual"
+    },
+    {
+     "tipo": "transferencia",
+     "banco": "Transferencia",
+     "pct": 10,
+     "fuente": "manual"
+    },
+    {
+     "tipo": "cuotas",
+     "banco": "Varios",
+     "cuotas": 6,
+     "minimo": "desde $170.000",
+     "texto": "3 cuotas desde $80.000",
+     "fuente": "manual"
+    }
+   ]
+  },
+  "tiendapincha": {
+   "promos": [
+    {
+     "tipo": "transferencia",
+     "banco": "Transferencia",
+     "pct": 5,
+     "fuente": "manual"
+    },
+    {
+     "tipo": "cuotas",
+     "banco": "Mercado Pago",
+     "cuotas": 6,
+     "minimo": "desde $145.000",
+     "fuente": "manual"
+    }
+   ]
+  },
+  "tiendatalleres": {
+   "promos": [
+    {
+     "tipo": "socios",
+     "banco": "Socios",
+     "pct": 20,
+     "texto": "hasta 20%, se aplica al finalizar la compra",
+     "fuente": "manual"
+    },
+    {
+     "tipo": "cuotas",
+     "banco": "Varios",
+     "cuotas": 6,
+     "minimo": "desde $100.000",
+     "texto": "3 cuotas con Visa y Mastercard sin mínimo",
+     "fuente": "manual"
+    },
+    {
+     "tipo": "cuotas",
+     "banco": "Naranja X",
+     "cuotas": 5,
+     "texto": "también con Go Cuotas",
+     "fuente": "manual"
+    }
+   ]
+  },
+  "tiendagranate": {
+   "promos": [
+    {
+     "tipo": "socios",
+     "banco": "Socios",
+     "pct": 15,
+     "texto": "con la cuota al día, en productos oficiales",
+     "fuente": "manual"
+    }
+   ]
+  },
+  "puma": {
+   "promos": [
+    {
+     "tipo": "cuotas",
+     "banco": "Visa y Mastercard",
+     "cuotas": 6,
+     "minimo": "desde $200.000",
+     "texto": "3 cuotas desde $125.000",
+     "fuente": "manual"
+    }
+   ]
+  }
+ },
+ "errores": {}
+}
